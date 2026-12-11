@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-10T08:50:00Z"
+ },
+ "title": "Hewatele: homepage redesign (concept)",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5900,
+   "title": "Desktop 1440",
+   "expand": "fill"
+  },
+  "Mobile.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 390,
+   "h": 8000,
+   "title": "Mobile 390",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Desktop2.dc.html": {
+   "x": 2560,
+   "y": 0,
+   "w": 1440,
+   "h": 6200,
+   "title": "v2 Desktop 1440",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Mobile2.dc.html": {
+   "x": 4080,
+   "y": 0,
+   "w": 390,
+   "h": 8400,
+   "title": "v2 Mobile 390",
+   "expand": "fill",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Mobile.dc.html",
+  "Desktop2.dc.html",
+  "Mobile2.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "Hewatele: an evidence-led homepage",
+   "kind": "title1",
+   "maxW": 1910
+  },
+  "n1": {
+   "x": 1990,
+   "y": 0,
+   "w": 360,
+   "fill": "blue",
+   "size": "s",
+   "text": "WHAT CHANGED, AND THE AUDIT FINDING BEHIND IT\n\nNo clear next step: a primary 'Request supply' button in the header and hero, a sticky Call / Request bar on mobile, and a request form that asks what the facility needs.\n\nPartners shown one at a time: all 14 are in one grid.\n\nHistory timeline as an unreadable picture: replaced by live-text impact figures and the Tatu City plant story.\n\nImpact counters wasting scroll: four figures in one row (a 2 by 2 grid on mobile).\n\nLow contrast text: body text is now #2B2B33 and #555560 on white; purple is used for fills and headings, never for small text on dark.\n\nStaff login under the contact form: now a small footer link.\n\nCluttered testimonials: three quotes with name and role, side by side.\n\nOutdated title: Mrs Kenyatta is labelled 'Former First Lady of Kenya'."
+  },
+  "n2": {
+   "x": 1990,
+   "y": 1000,
+   "w": 360,
+   "fill": "orange",
+   "size": "s",
+   "text": "KEPT FROM THE LIVE SITE\n\nPurple #A03890 and blue #15AAE2 (read from the site), the mission and vision wording, the founder quote, the figures 27 counties, 377 facilities and 54,000 beneficiaries, the 14 partner names, the three testimonials, the contact details and the Hewatele name."
+  },
+  "n3": {
+   "x": 1990,
+   "y": 1900,
+   "w": 360,
+   "fill": "orange",
+   "size": "s",
+   "text": "TO CONFIRM WITH HEWATELE\n\nThe official logo and real photography (picture slots mark where they go). The Tatu City plant line: capacity and groundbreaking date come from press coverage, and the current status is not stated. Testimonial dates. Whether the 2014 'Established' stat should read as years. Where the form should send requests, and who answers. The timeline milestones from the 'Progress to Date' image, which I could not read as text. The tablet layouts (768 and 1024) are not designed yet."
+  },
+  "t2": {
+   "x": 2560,
+   "y": -260,
+   "text": "Version 2: bolder, built around breath",
+   "kind": "title1",
+   "maxW": 1910
+  },
+  "v2a": {
+   "x": 4550,
+   "y": 0,
+   "w": 380,
+   "fill": "blue",
+   "size": "s",
+   "text": "VERSION 2: WHAT I TOOK FROM THE VIDEO, AND WHAT I MADE OF IT\n\nFrom the reel: pages built as stacked rounded sheets that slide over each other as you scroll, dark and light alternating; a halftone dot field in the hero; huge statement type; pill buttons with a circle arrow; an expanding list of services; a giant wordmark closing the page.\n\nMade for Hewatele:\n- The dot field is gas. It drifts upward behind a breathing set of rings around an O2 core, so the hero is about air, not a stock photo.\n- The headline is the company's own name: Hewatele means 'abundant air'.\n- 'From plant to patient' is an expanding list of the real solutions, with a moving band of oxygen, nitrogen, piping and PSA plants.\n- Reach figures sit on a blue sheet with a dot texture.\n- Request supply lives on the brand-purple sheet at the end, then the giant Hewatele wordmark.\n\nMotion stops for anyone with reduced-motion turned on. Partners and testimonials stay static and fully visible."
+  },
+  "v2b": {
+   "x": 4550,
+   "y": 1100,
+   "w": 380,
+   "fill": "orange",
+   "size": "s",
+   "text": "TO CONFIRM WITH HEWATELE (v2)\n\n'Hewatele means abundant air in Swahili' comes from press coverage (ADF Magazine), not their site. The pinned hero and the stacked sheets work when the page scrolls in full view; in the canvas frame they may look flatter. The O2 rings and dots are decorative, not data. The accordion shows the three solutions I could verify; their site lists more."
+  }
+ },
+ "designSystems": []
+}
