@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hewatele: hero concept, supply access</title>
+<meta name="description" content="Concept for a proposed Hewatele homepage hero by TheCompany.design. A design proposal, not a live system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#060C18; --bg2:#0A1424; --surf:#0D1829; --surf2:#101E33; --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --tx:#F4F6FA; --mut:#A9B4C6; --dim:#7E8BA0; --cy:#15AAE2; --cyl:#6FD0F2; --pu:#A03890; --pu2:#8E2F81;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,.mk:focus-visible{outline:3px solid var(--cyl);outline-offset:3px;border-radius:6px}
+.mk:focus-visible{outline:none}
+.mk:focus-visible .dot{stroke:#fff;stroke-width:2}
+
+.hero{position:relative;min-height:100vh;overflow:hidden;background:
+  radial-gradient(900px 600px at 78% 40%,rgba(21,170,226,.10),transparent 65%),
+  radial-gradient(700px 500px at 5% 0%,rgba(160,56,144,.10),transparent 60%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 70% 45%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 45%,#000 10%,transparent 70%);pointer-events:none}
+.wrap{position:relative;max-width:1360px;margin:0 auto;padding:0 56px}
+
+header.top{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:88px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Newsreader,Georgia,serif;font-size:28px}
+.brand i{width:12px;height:12px;border-radius:6px;background:var(--pu);display:block}
+nav.main{display:flex;align-items:center;gap:6px}
+nav.main a{font-size:15px;color:var(--mut);padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:8px;transition:color .2s,background .2s}
+nav.main a:hover{color:#fff;background:rgba(255,255,255,.05)}
+.tel{font-size:15px;color:var(--mut);min-height:44px;display:flex;align-items:center}
+.tel:hover{color:#fff}
+
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center;padding:28px 0 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyl)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--cy)}
+h1{margin:22px 0 22px;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(40px,4.6vw,68px);line-height:1.04;letter-spacing:-.018em}
+h1 em{font-style:normal;color:var(--cyl)}
+.lead{margin:0 0 36px;font-size:19px;line-height:1.6;color:var(--mut);max-width:500px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:10px;font-size:16px;font-weight:600;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s;cursor:pointer}
+.btn.p{background:var(--pu);color:#fff;border:1px solid var(--pu);box-shadow:0 8px 24px -10px rgba(160,56,144,.7)}
+.btn.p:hover{background:var(--pu2);transform:translateY(-1px)}
+.btn.s{background:transparent;color:#fff;border:1px solid var(--line2)}
+.btn.s:hover{border-color:var(--cy);background:rgba(21,170,226,.07)}
+.note{margin:28px 0 0;font-size:13px;line-height:1.55;color:var(--dim);max-width:460px;padding-left:14px;border-left:2px solid var(--line2)}
+
+/* dashboard */
+.dash{position:relative;background:linear-gradient(180deg,var(--surf2),var(--surf));border:1px solid var(--line);border-radius:20px;
+  box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 50px 100px -30px rgba(0,0,0,.8),0 0 0 1px rgba(0,0,0,.4),0 30px 80px -40px rgba(21,170,226,.35);
+  animation:rise .9s cubic-bezier(.2,.7,.2,1) both .1s}
+@keyframes rise{from{opacity:0;transform:translateY(28px) scale(.985)}to{opacity:1;transform:none}}
+.dh{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.dh .l{display:flex;align-items:center;gap:12px;min-width:0}
+.dh .mark{width:10px;height:10px;border-radius:5px;background:var(--pu)}
+.dh .nm{font-family:Newsreader,Georgia,serif;font-size:19px}
+.dh .sep{width:1px;height:16px;background:var(--line2)}
+.dh .sn{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--cyl);border:1px solid rgba(111,208,242,.35);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;border:1.5px solid var(--cyl)}
+
+.db{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:0}
+.mapbox{position:relative;border-right:1px solid var(--line);min-height:520px;background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}
+#map{display:block;width:100%;height:100%;max-height:640px}
+.grat line{stroke:rgba(255,255,255,.05);stroke-width:1}
+.nb path{fill:rgba(255,255,255,.02);stroke:rgba(255,255,255,.08);stroke-width:1}
+.ke{fill:#0F2037;stroke:rgba(111,208,242,.55);stroke-width:1.4;stroke-linejoin:round}
+.lk{fill:none;stroke:var(--cy);stroke-width:1.6;stroke-dasharray:3 7;stroke-linecap:round;opacity:.75;animation:flow 2.4s linear infinite,fade .8s ease both;animation-delay:0s,var(--d)}
+@keyframes flow{to{stroke-dashoffset:-20}}
+@keyframes fade{from{opacity:0}to{opacity:.75}}
+.mk{cursor:pointer;outline:none}
+.mk .hit{fill:transparent}
+.mk .dot{r:6.5;fill:var(--cyl);stroke:#07101E;stroke-width:2;transition:r .2s}
+.mk .ring{fill:none;stroke:var(--cy);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:ping 3.6s ease-out infinite;animation-delay:var(--d)}
+@keyframes ping{0%{transform:scale(.8);opacity:.9}70%,100%{transform:scale(3.4);opacity:0}}
+.mk:hover .dot,.mk.on .dot{r:8.5;fill:#fff}
+.mk .lb{font-size:18px;font-weight:500;fill:#E6EDF7;paint-order:stroke;stroke:#0A1424;stroke-width:4px;stroke-linejoin:round}
+.legend{position:absolute;left:18px;right:18px;bottom:16px;display:flex;flex-direction:column;gap:10px}
+.info{background:rgba(7,14,26,.82);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:62px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.info b{display:block;font-size:15px;font-weight:600}
+.info span{font-size:13px;color:var(--mut);line-height:1.45}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--dim);line-height:1.4}
+.key i{display:inline-block;vertical-align:middle;margin-right:8px}
+.key .a{width:9px;height:9px;border-radius:50%;background:var(--cyl)}
+.key .b{width:20px;height:0;border-top:2px dashed var(--cy)}
+
+.panel{display:flex;flex-direction:column;padding:18px;gap:12px}
+.plabel{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.act{display:block;width:100%;text-align:left;background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:14px;padding:14px 16px 14px 18px;color:#fff;font:inherit;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.act:hover{border-color:var(--cy);background:rgba(21,170,226,.07);transform:translateY(-1px)}
+.act .t{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase}
+.act .t svg{flex:0 0 18px;transition:transform .2s}
+.act:hover .t svg{transform:translateX(3px)}
+.act .d{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--mut);font-weight:400;letter-spacing:0;text-transform:none}
+.act.pri{background:linear-gradient(180deg,rgba(160,56,144,.28),rgba(160,56,144,.14));border-color:rgba(160,56,144,.7)}
+.act.pri:hover{border-color:#d067c3;background:linear-gradient(180deg,rgba(160,56,144,.38),rgba(160,56,144,.2))}
+.act[aria-expanded="true"] .t svg{transform:rotate(90deg)}
+.reveal{display:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;line-height:1.55;color:var(--mut)}
+.act[aria-expanded="true"] + .reveal,.reveal.open{display:block}
+.reveal a{display:flex;align-items:center;min-height:40px;color:#fff;font-weight:500}
+.reveal a:hover{color:var(--cyl)}
+.stats{display:grid;gap:8px;margin-top:auto}
+.st{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:rgba(255,255,255,.02)}
+.st .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.st .v{margin-top:4px;font-size:15px;line-height:1.4;color:#EAF0F8}
+.st .v strong{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:28px;margin-right:6px;color:#fff}
+.fn{margin:2px 0 0;font-size:12px;color:var(--dim);line-height:1.5}
+
+@media (max-width:1180px){
+  .wrap{padding:0 36px}
+  .grid{grid-template-columns:1fr;gap:48px;padding:32px 0 72px}
+  .lead,.note{max-width:620px}
+  nav.main{display:none}
+}
+@media (max-width:820px){
+  .db{grid-template-columns:1fr}
+  .mapbox{border-right:0;border-bottom:1px solid var(--line);min-height:0}
+  #map{height:auto;max-height:540px}
+  .legend{position:static;padding:0 16px 16px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  header.top{min-height:72px}
+  .tel{display:none}
+  .grid{padding:12px 0 56px;gap:36px}
+  h1{font-size:38px}
+  .lead{font-size:17px;margin-bottom:28px}
+  .ctas .btn{width:100%}
+  .dh{padding:12px 14px}
+  .dh .sep,.dh .sn{display:none}
+  .chip{font-size:11px;padding:5px 10px}
+  .grat,.nb{display:none}
+  .mk .lb{display:none}
+  .mk .dot{r:7}
+  .mk .ring{stroke-width:2}
+  .mapbox{padding-bottom:0}
+  #map{height:auto;max-height:420px}
+  .legend{padding:0 12px 14px}
+  .panel{padding:16px}
+  .act{padding:16px}
+  .act .t{font-size:13.5px}
+  .act .d{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+  .mk .ring{opacity:0}
+  .lk{opacity:.75}
+}
+</style>
+</head>
+<body>
+<section class="hero" aria-labelledby="h">
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="#" aria-label="Hewatele home"><i></i>Hewatele</a>
+      <nav class="main" aria-label="Main">
+        <a href="https://www.hewatele.org/">About us</a>
+        <a href="#network">Network</a>
+        <a href="https://www.hewatele.org/">Solutions</a>
+        <a href="https://www.hewatele.org/index.php/media-centre/news">Media centre</a>
+        <a href="mailto:info@hewatele.org">Contact</a>
+      </nav>
+      <a class="tel" href="tel:+254796968267">Sales +254 796 968 267</a>
+    </header>
+
+    <div class="grid">
+      <div class="copy">
+        <div class="eyebrow">Medical oxygen, within reach</div>
+        <h1 id="h">Oxygen is essential. <em>Access to it shouldn't be complicated.</em></h1>
+        <p class="lead">Reliable medical oxygen solutions and infrastructure to support healthcare facilities across the region.</p>
+        <div class="ctas">
+          <a class="btn p" href="mailto:info@hewatele.org?subject=Oxygen%20supply%20enquiry">Request Oxygen Supply</a>
+          <a class="btn s" href="#network">Explore Our Network</a>
+        </div>
+        <p class="note">Concept preview. The dashboard shown here is a design proposal for a supply access experience on Hewatele's website. It is not a live system, and it shows no live supply or operational data.</p>
+      </div>
+
+      <div class="dash" id="network" role="region" aria-label="Proposed supply network dashboard (concept)">
+        <div class="dh">
+          <div class="l"><span class="mark"></span><span class="nm">Hewatele</span><span class="sep"></span><span class="sn">Supply Network</span></div>
+          <span class="chip">Concept preview</span>
+        </div>
+        <div class="db">
+          <div class="mapbox">
+            {{SVG}}
+            <div class="legend">
+              <div class="info" id="info" aria-live="polite"><b>Sites named by Hewatele</b><span>Select a marker to see what it is.</span></div>
+              <div class="key"><span><i class="a"></i>Named site</span><span><i class="b"></i>Illustrative link, not a delivery route</span></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="plabel">Supply access</div>
+            <div>
+              <a class="act pri" href="mailto:info@hewatele.org?subject=Oxygen%20supply%20enquiry">
+                <span class="t">Request oxygen supply <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                <span class="d">Connect with our team to initiate a supply enquiry.</span>
+              </a>
+            </div>
+            <div>
+              <button class="act" id="rc" type="button" aria-expanded="false" aria-controls="rcp">
+                <span class="t">Find regional contact <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                <span class="d">Find the appropriate Hewatele contact for your region.</span>
+              </button>
+              <div class="reveal" id="rcp">
+                Regional contacts are not yet listed here. Until they are, reach the team directly:
+                <a href="tel:+254796968267">Sales +254 796 968 267</a>
+                <a href="tel:+254716120120">Main line +254 716 120 120</a>
+                <a href="mailto:info@hewatele.org">info@hewatele.org</a>
+              </div>
+            </div>
+            <div class="stats">
+              <div class="st"><div class="k">Regional coverage</div><div class="v"><strong>27</strong>counties</div></div>
+              <div class="st"><div class="k">Production facilities</div><div class="v">PSA plants in Nakuru and Bungoma; manufacturing site at Tatu City</div></div>
+              <div class="st"><div class="k">Supply enquiry access</div><div class="v">Phone, email and a request form</div></div>
+              <p class="fn">County count from hewatele.org. Site names from hewatele.org and press coverage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var info=document.getElementById('info');
+  var def=info.innerHTML;
+  var mks=document.querySelectorAll('.mk');
+  function show(m){
+    mks.forEach(function(x){x.classList.toggle('on',x===m)});
+    if(m)info.innerHTML='<b>'+m.dataset.name+'</b><span>'+m.dataset.role+'</span>';
+    else info.innerHTML=def;
+  }
+  mks.forEach(function(m){
+    m.addEventListener('mouseenter',function(){show(m)});
+    m.addEventListener('mouseleave',function(){show(null)});
+    m.addEventListener('focus',function(){show(m)});
+    m.addEventListener('blur',function(){show(null)});
+    m.addEventListener('click',function(){show(m)});
+    m.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(m)}});
+  });
+  var rc=document.getElementById('rc'),rp=document.getElementById('rcp');
+  rc.addEventListener('click',function(){var o=rc.getAttribute('aria-expanded')==='true';rc.setAttribute('aria-expanded',o?'false':'true');rp.classList.toggle('open',!o)});
+})();
+</script>
+</body>
+</html>
