@@ -64,126 +64,71 @@
 .m-f svg{flex:0 0 40px;width:40px;height:40px;fill:none;stroke:var(--cy);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .m-f b{display:block;font-size:17px;font-weight:600}.m-f span{font-size:14px;color:var(--mut)}
 
-/* 2 supply */
-#supply .glowbg{right:-200px;top:200px;width:700px;height:700px;background:radial-gradient(closest-side,rgba(160,56,144,.22),transparent)}
-.pipe{position:relative;margin-top:64px;padding:0;overflow:visible}
-.p-track{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-.p-track::before{content:"";position:absolute;left:10%;right:10%;top:34px;height:2px;background:repeating-linear-gradient(90deg,rgba(111,208,242,.5) 0 8px,transparent 8px 16px)}
-.p-flow{position:absolute;left:10%;top:31px;width:60px;height:8px;border-radius:8px;background:linear-gradient(90deg,transparent,var(--cyl),transparent);filter:blur(1px);animation:flow 5s linear infinite}
-@keyframes flow{from{left:10%}to{left:calc(90% - 60px)}}
-.p-n{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;padding:0 6px 6px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-align:center}
-.p-i{width:70px;height:70px;border-radius:20px;background:var(--card);border:1px solid var(--bd2);display:grid;place-items:center;transition:all .3s}
-.p-n .tx{display:flex;flex-direction:column;align-items:center;gap:4px}
-.p-i svg{width:34px;height:34px;fill:none;stroke:var(--mut);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
-.p-n b{font-size:15px;font-weight:600;color:var(--mut);transition:color .3s}
-.p-n small{font-size:12px;letter-spacing:.1em;color:var(--dim)}
-.p-n:hover .p-i,.p-n[aria-selected=true] .p-i{border-color:var(--cyl);background:#0d2236;box-shadow:0 0 0 6px rgba(21,170,226,.12),0 18px 40px -14px rgba(21,170,226,.7)}
-.p-n:hover svg,.p-n[aria-selected=true] svg{stroke:var(--cyl)}
-.p-n:hover b,.p-n[aria-selected=true] b{color:#fff}
-.p-d{margin-top:40px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;padding:6px 0 6px 28px;border-left:3px solid var(--cy);min-height:96px}
-.p-d .num{font-family:Newsreader,Georgia,serif;font-size:48px;line-height:1;color:var(--cyl)}
-.p-d h3{margin:0 0 6px;font-size:19px;font-weight:600}.p-d p{margin:0;color:var(--mut);line-height:1.65;font-size:16px;max-width:760px}
-.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:84px}
-.ln{position:relative;padding:28px 0 0;border-top:3px solid var(--cy);display:flex;flex-direction:column;gap:16px;transition:transform .35s}
-.ln:nth-child(2){border-top-color:var(--pu)}
-.ln:hover{transform:translateY(-6px)}
-.ln .ic{width:auto;height:auto;display:block}
-.ln .ic svg{width:44px;height:44px;fill:none;stroke:var(--cy);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.ln h3{margin:6px 0 0;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1.1}
-.ln p{margin:0;color:var(--mut);line-height:1.65;font-size:15.5px;flex:1}
-.ln a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;color:var(--cyl)}
-.ln:nth-child(2) a{color:var(--pul)}
-.ln a::after{content:"\2192";transition:transform .25s}.ln a:hover::after{transform:translateX(5px)}
+/* ---- calm system: dark = supply, reach, plant, contact; light = about, voices ---- */
+.rule{border-top:1px solid var(--bd)}
+.sec-h{max-width:760px}
 
-/* marquee */
-.mq{position:relative;overflow:hidden;padding:30px 0;background:var(--pu)}
-.mq-t{display:flex;width:max-content;animation:mq 34s linear infinite;font-family:Newsreader,Georgia,serif;font-size:clamp(42px,7vw,96px);line-height:1.1;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.85)}
-.mq-t span{display:flex;align-items:center;gap:36px;padding-right:36px;white-space:nowrap}
-.mq-t i{width:12px;height:12px;border-radius:50%;background:#fff;display:block}
-.mq-t span:nth-child(odd){color:#fff;-webkit-text-stroke:0}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* supply */
+#supply{padding:150px 0 140px}
+.steps{list-style:none;margin:84px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:28px}
+.steps li{padding-top:22px;border-top:1px solid var(--bd2);transition:border-color .3s}
+.steps li:hover{border-top-color:var(--cyl)}
+.steps small{display:block;font-size:13px;letter-spacing:.14em;color:var(--cyl)}
+.steps h3{margin:14px 0 10px;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:28px;line-height:1.1}
+.steps p{margin:0;font-size:15px;line-height:1.6;color:var(--mut)}
+.offer{margin-top:130px;border-bottom:1px solid var(--bd2)}
+.offer h3.cap{margin:0 0 26px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.of{display:grid;grid-template-columns:1fr 1.3fr auto;gap:48px;align-items:start;padding:34px 0;border-top:1px solid var(--bd2)}
+.of h4{margin:0;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1.12}
+.of p{margin:4px 0 0;font-size:16px;line-height:1.65;color:var(--mut)}
+.of a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;color:var(--cyl);white-space:nowrap}
+.of a::after{content:"\2192";transition:transform .25s}.of a:hover::after{transform:translateX(5px)}
 
-/* 3 impact bento */
-.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(150px,auto);gap:18px;margin-top:64px}
-.b{position:relative;padding:26px 0 0;border-top:2px solid #05090F;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
-.b .num{font-family:Newsreader,Georgia,serif;line-height:.9;letter-spacing:-.03em}
-.b .lab{font-size:18px;font-weight:500;color:#05090F;padding-bottom:6px}
-.b1{grid-column:span 5;grid-row:span 2}
-.b1 .num{font-size:clamp(96px,13vw,190px);color:#05090F}
-.b2{grid-column:span 7;grid-row:span 2;padding:0;border:0;border-radius:26px;background:#06101c;box-shadow:0 30px 70px -30px rgba(5,9,15,.7)}
-.b2 .cap{position:absolute;right:28px;top:24px;z-index:2;text-align:right}.b2 .cap b{display:block;font-size:17px;font-weight:600}.b2 .cap span{font-size:13.5px;color:var(--mut)}
-.b2 svg.map{position:absolute;inset:0;width:100%;height:100%}
-.b3{grid-column:span 4}.b3 .num{font-size:78px}
-.b4{grid-column:span 8;flex-direction:row;align-items:center;gap:36px;justify-content:flex-start}
-.ring{position:relative;width:150px;height:150px;flex:0 0 150px}
-.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
-.ring circle{fill:none;stroke-width:11;stroke-linecap:round}
-.ring .tr{stroke:rgba(5,9,15,.18)}.ring .fg{stroke:#05090F;stroke-dasharray:408;stroke-dashoffset:408;transition:stroke-dashoffset 1.8s cubic-bezier(.2,.7,.2,1) .2s;}
-.in .ring .fg,.ring.in .fg{stroke-dashoffset:calc(408 - 408 * 27 / 47)}
-.ring .c{position:absolute;inset:0;display:grid;place-items:center;font-family:Newsreader,Georgia,serif;font-size:40px}
-.b4 .num{font-size:64px}
-.src{margin:30px 0 0;font-size:13.5px;color:rgba(5,9,15,.75)}
-.mk{fill:var(--cream)}.mk.o{fill:var(--o)}.mk.gg{fill:var(--g)}.mk.yy{fill:var(--y)}
-.mpl{font-size:11px;fill:#fff;font-family:Inter,sans-serif}
-.mpr{fill:none;stroke-width:1.5;opacity:.7;transform-box:fill-box;transform-origin:center;animation:ringp 3s ease-in-out infinite}
-@keyframes ringp{0%,100%{transform:scale(.8);opacity:.8}50%{transform:scale(1.4);opacity:.1}}
+/* reach */
+#impact{padding:140px 0 130px;border-top:1px solid var(--bd)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:84px}
+.st{padding-top:26px;border-top:1px solid var(--bd2)}
+.st .num{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(64px,8vw,112px);line-height:.95;letter-spacing:-.03em;color:#fff}
+.st .lab{margin-top:18px;font-size:17px;color:var(--mut);line-height:1.5}
+.src{margin:56px 0 0;font-size:14px;line-height:1.6;color:var(--dim);max-width:640px}
 
-/* 4 voices */
-.vo{display:grid;grid-template-columns:1.35fr .65fr;gap:20px;margin-top:60px}
-.vq{position:relative;padding:8px 40px 8px 0;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-.vq::before{content:"\201C";position:absolute;left:-8px;top:-70px;font-family:Newsreader,Georgia,serif;font-size:300px;line-height:1;color:var(--pu);opacity:.55}
-.vq blockquote{padding-top:70px}
-.vq blockquote{position:relative;margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(28px,3.3vw,44px);line-height:1.2;transition:opacity .4s}
-.vq footer{position:relative;margin-top:32px;font-size:15px;color:var(--mut);transition:opacity .4s}.vq footer b{display:block;color:#fff;font-size:17px;font-weight:600}
-.vq.sw blockquote,.vq.sw footer{opacity:0}
-.vl{display:flex;flex-direction:column;gap:0;justify-content:center}
-.vb{text-align:left;padding:26px 0 26px 22px;border:0;border-top:1px solid var(--bd2);background:none;color:var(--mut);font:inherit;cursor:pointer;position:relative;overflow:hidden;transition:all .3s}.vb:last-child{border-bottom:1px solid var(--bd2)}
-.vb b{display:block;color:#fff;font-size:16px;font-weight:600}.vb span{font-size:14px}
-.vb:hover{color:#fff}
-.vb[aria-selected=true]{color:#fff;background:linear-gradient(90deg,rgba(160,56,144,.28),transparent)}
-.vb i{position:absolute;left:0;top:0;height:2px;width:0;background:var(--cy)}
-.vb[aria-selected=true] i{animation:prog 7s linear forwards}
-.vo.paused .vb i{animation-play-state:paused}
-@keyframes prog{to{width:100%}}
+/* voices + partners (light) */
+#voices{padding:140px 0 120px}
+.q-main{margin:80px 0 0;max-width:980px}
+.q-main blockquote{margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(30px,3.8vw,52px);line-height:1.18;letter-spacing:-.012em}
+.q-main figcaption,.q-sm figcaption{margin-top:28px;font-size:15px;color:var(--mut)}
+.q-main figcaption b,.q-sm figcaption b{display:block;color:#17102A;font-size:16.5px;font-weight:600}
+.q-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:84px}
+.q-sm{margin:0;padding-top:28px;border-top:1px solid var(--bd2)}
+.q-sm blockquote{margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.2vw,28px);line-height:1.3}
+.pt{margin-top:120px;padding-top:44px;border-top:1px solid var(--bd2)}
+.pt h3{margin:0 0 26px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.pt ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 44px}
+.pt li{font-family:Newsreader,Georgia,serif;font-size:clamp(20px,2vw,26px);color:#3a3550}
 
-/* 5 partners */
-.pr{margin-top:56px;display:grid;gap:10px}
-.pr-r{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.pr-t{display:flex;gap:0;width:max-content;animation:mq 46s linear infinite;align-items:center}
-.pr-r:nth-child(2) .pr-t{animation-direction:reverse;animation-duration:54s}
-.pr-r:hover .pr-t{animation-play-state:paused}
-.chip{display:inline-flex;align-items:center;white-space:nowrap;font-family:Newsreader,Georgia,serif;font-size:clamp(26px,3vw,40px);color:#E8EEF7;padding:10px 0}
-.chip::after{content:'';width:9px;height:9px;border-radius:50%;background:var(--pu);margin:0 38px}
-.pr-t .chip:nth-child(3n+2)::after{background:var(--cy)}
+/* plant */
+#plant{padding:140px 0;border-top:1px solid var(--bd)}
+.pl{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}
+.pl-f{display:grid;gap:0}
+.pl-f div{padding:30px 0;border-top:1px solid var(--bd2)}.pl-f div:last-child{border-bottom:1px solid var(--bd2)}
+.pl-f b{display:block;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,60px);line-height:1;letter-spacing:-.02em;color:#fff}
+.pl-f span{display:block;margin-top:10px;font-size:16px;color:var(--mut)}
 
-/* 6 plant */
-.pl{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.pl-v{position:relative;aspect-ratio:1/.92;padding:0;overflow:visible}
-.pl-v svg{position:absolute;inset:0;width:100%;height:100%}
-.pl-v .tag{position:absolute;left:20px;bottom:18px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
-.tl{margin:34px 0 0;padding:0;list-style:none;display:grid;gap:0}
-.tl li{position:relative;padding:0 0 26px 34px;border-left:1px solid var(--bd2);margin-left:6px}
-.tl li::before{content:"";position:absolute;left:-7px;top:4px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--cyl)}
-.tl li:last-child{border-left-color:transparent;padding-bottom:0}
-.tl b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--cyl);margin-bottom:6px}.tl span{font-size:17px;line-height:1.55;color:var(--mut)}
-
-/* 7 contact */
-#contact{background:linear-gradient(155deg,#A03890 0%,#86297a 60%,#6d2062 100%)}
-#contact .s-eye{color:#fff}#contact .s-eye::before{background:#fff}#contact .s-h em{color:var(--cream)}#contact .s-lead{color:#F6E3F2}
-#contact::after{content:'';position:absolute;right:-180px;bottom:-220px;width:620px;height:620px;border-radius:50%;border:1px solid rgba(255,255,255,.25);box-shadow:0 0 0 70px rgba(255,255,255,.04),0 0 0 140px rgba(255,255,255,.03);pointer-events:none}
-.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+/* contact */
+#contact{background:var(--bg2);padding:140px 0;border-top:1px solid var(--bd)}
+.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.ct-l small{display:block;margin-top:34px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
 .ct-l a.big{display:flex;align-items:center;min-height:48px;font-size:26px;font-weight:500;letter-spacing:-.01em;transition:color .2s}
-.ct-l a.big:hover{color:var(--cream)}
-.ct-l small{display:block;margin-top:22px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#F1D5EC}
-.ct-l address{font-style:normal;margin-top:30px;font-size:15px;line-height:1.7;color:var(--mut)}
-.fm{position:relative;z-index:1;padding:0;display:grid;gap:22px}
-.fm .r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fm label{display:block;margin-bottom:4px;font-size:13.5px;color:#F6E3F2}
-.fm input,.fm select,.fm textarea{width:100%;min-height:50px;padding:12px 0;border-radius:0;border:0;border-bottom:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:inherit;font-size:17px}
+.ct-l a.big:hover{color:var(--cyl)}
+.fm{display:grid;gap:26px}
+.fm .r2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fm label{display:block;margin-bottom:2px;font-size:13.5px;color:var(--mut)}
+.fm input,.fm select,.fm textarea{width:100%;min-height:50px;padding:12px 0;border:0;border-bottom:1px solid var(--bd2);border-radius:0;background:transparent;color:#fff;font:inherit;font-size:17px}
 .fm textarea{resize:vertical}.fm select option{color:#000}
-.fm input:focus,.fm select:focus,.fm textarea:focus{border-bottom-color:var(--cream);outline:none}
-.fm .s-btn{background:#fff;color:#7c2a70;width:100%;min-height:56px;font-size:16.5px}
-.fm .hint{margin:0;font-size:13px;color:#F1D5EC;line-height:1.5}
+.fm input:focus,.fm select:focus,.fm textarea:focus{border-bottom-color:var(--cyl);outline:none}
+.fm .s-btn{width:100%;min-height:56px;font-size:16.5px}
+.s-body .fm button.s-btn{color:#0A1424}
+.fm .hint{margin:0;font-size:13px;color:var(--dim);line-height:1.5}
 
 /* footer */
 .ft{background:#03060B;border-top:1px solid var(--bd);padding:70px 0 40px}
@@ -198,33 +143,25 @@
 .ft .lo a{display:inline-flex;align-items:center;min-height:44px;color:var(--mut)}.ft .lo a:hover{color:#fff}
 
 @media (max-width:980px){
-  .s-sec{padding:92px 0}.s-w{padding:0 22px}
-  .m-row,.vo,.pl,.ct{grid-template-columns:1fr}
-  .lines{grid-template-columns:1fr}
-  .bento{grid-template-columns:repeat(6,1fr)}
-  .b2 .cap{position:static;padding:24px 26px 0}.b2 svg.map{position:relative;inset:auto;height:300px;width:100%}
-  .lines{gap:44px}.vq{padding:8px 0}
-  .b1{grid-column:span 6;grid-row:auto}.b2{grid-column:span 6;grid-row:auto;min-height:0}.b3{grid-column:span 6}.b4{grid-column:span 6}
-  .p-track{grid-template-columns:1fr;gap:6px}.p-track::before,.p-flow{display:none}
-  .p-n{flex-direction:row;text-align:left;gap:16px;padding:10px 12px;border-radius:16px;align-items:center}
-  .p-n[aria-selected=true]{background:rgba(21,170,226,.07)}
-  .p-i{width:56px;height:56px;border-radius:16px;flex:0 0 56px}.p-n .tx{align-items:flex-start;gap:2px}
-  .pipe{padding:20px 14px}.p-d{grid-template-columns:1fr;gap:6px}
-  .vl{flex-direction:column}.vq{min-height:300px}
+  .s-sec{padding:96px 0!important}.s-w{padding:0 22px}
+  .m-row,.pl,.ct,.q-row{grid-template-columns:1fr;gap:44px}
+  .steps{grid-template-columns:1fr;gap:0;margin-top:56px}
+  .steps li{display:grid;grid-template-columns:48px 1fr;column-gap:12px;padding:24px 0}
+  .steps small{grid-row:1/3;padding-top:6px}.steps h3{margin:0 0 6px;font-size:26px}
+  .of{grid-template-columns:1fr;gap:12px;padding:28px 0}.offer{margin-top:84px}
+  .stats{grid-template-columns:1fr;gap:34px;margin-top:56px}
+  .q-main{margin-top:56px}.q-row{margin-top:56px}.pt{margin-top:84px}
+  .pl-f{margin-top:4px}
   .ft-g{grid-template-columns:1fr;gap:34px}
 }
 @media (max-width:560px){
   .fm .r2{grid-template-columns:1fr}
-  .b4{flex-direction:column;align-items:flex-start;gap:20px}
   .ct-l a.big{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){
   .js .rv{opacity:1;transform:none;transition:none}
-  .mq-t,.pr-t,.p-flow,.mpr,.vb i{animation:none!important}
   .mand .w{color:#fff!important}.mand .w.hl{color:var(--cyl)!important}
-  .ring .fg{transition:none;stroke-dashoffset:calc(408 - 408 * 27 / 47)}
-  .pr-r{overflow:visible;mask-image:none;-webkit-mask-image:none}.pr-t{flex-wrap:wrap;width:auto;justify-content:center}.pr-t [aria-hidden]{display:none}
-  .mq-t{flex-wrap:wrap}
+  .s-light .mand .w{color:#17102A!important}.s-light .mand .w.hl{color:var(--pu)!important}
 }
 </style>
 
@@ -252,104 +189,74 @@
 
 <!-- 2 SUPPLY -->
 <section class="s-sec" id="supply" aria-labelledby="supply-h">
-  <div class="glowbg" aria-hidden="true"></div>
   <div class="s-w">
     <div class="s-eye rv">How supply works</div>
-    <h2 class="s-h rv" id="supply-h">From plant to patient<em>.</em></h2>
-    <p class="s-lead rv">Oxygen, nitrogen and the systems that carry them, from one Kenyan supplier. Select a stage to see how it works.</p>
-
-    <div class="pipe rv" id="pipe">
-      <div class="p-track" role="tablist" aria-label="Supply stages">
-        <span class="p-flow" aria-hidden="true"></span>
-        <button class="p-n" role="tab" aria-selected="true" data-i="0"><span class="p-i"><svg viewBox="0 0 40 40"><path d="M5 33V17l9 5v-5l9 5v-5l9 5V7h3v26z"/><path d="M5 33h30"/></svg></span><span class="tx"><small>01</small><b>Produce</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="1"><span class="p-i"><svg viewBox="0 0 40 40"><rect x="3" y="12" width="26" height="13" rx="6.5"/><path d="M29 17h5l3 4v4h-8"/><circle cx="11" cy="30" r="3"/><circle cx="31" cy="30" r="3"/></svg></span><span class="tx"><small>02</small><b>Deliver</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="2"><span class="p-i"><svg viewBox="0 0 40 40"><path d="M10 10c0-3 20-3 20 0v20c0 3-20 3-20 0z"/><path d="M10 10c0 3 20 3 20 0M10 20c0 3 20 3 20 0"/></svg></span><span class="tx"><small>03</small><b>Store</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="3"><span class="p-i"><svg viewBox="0 0 40 40"><path d="M4 12h14v16h18"/><circle cx="18" cy="12" r="3"/><circle cx="18" cy="28" r="3"/><path d="M30 24v8M26 24h8"/></svg></span><span class="tx"><small>04</small><b>Distribute</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="4"><span class="p-i"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M20 13v14M13 20h14"/></svg></span><span class="tx"><small>05</small><b>Patient</b></span></button>
-      </div>
-      <div class="p-d" aria-live="polite"><div class="num" id="pn">01</div><div><h3 id="pt">Produce</h3><p id="pp"></p></div></div>
-    </div>
-
-    <div class="lines">
-      <article class="s-card ln rv"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="12" width="26" height="13" rx="6.5"/><path d="M29 17h5l3 4v4h-8"/><circle cx="11" cy="30" r="3"/><circle cx="31" cy="30" r="3"/></svg></div><h3>Liquid oxygen and nitrogen</h3><p>Supplied in portable bulk ISO tanks and custom-built rigid cryogenic tankers, delivered directly to hospitals and manufacturing facilities. Designed to work with on-site bulk static cryogenic tanks of 1 to 30 tons.</p><a href="#contact" data-need="Liquid oxygen or nitrogen">Ask about this</a></article>
-      <article class="s-card ln rv d1"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 12h14v16h18"/><circle cx="18" cy="12" r="3"/><circle cx="18" cy="28" r="3"/><path d="M30 24v8M26 24h8"/></svg></div><h3>Medical gas piping systems</h3><p>A network of pipes, valves and outlets that safely delivers oxygen, nitrous oxide, medical air and vacuum to points across a healthcare facility.</p><a href="#contact" data-need="Medical gas piping">Ask about this</a></article>
-      <article class="s-card ln rv d2"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33V17l9 5v-5l9 5v-5l9 5V7h3v26z"/><path d="M5 33h30"/></svg></div><h3>PSA oxygen plants</h3><p>Hewatele&rsquo;s own plants that produce oxygen for health facilities, including those at Nakuru and Bungoma.</p><a href="#contact" data-need="PSA plant">Ask about this</a></article>
+    <h2 class="s-h rv sec-h" id="supply-h">From plant to patient<em>.</em></h2>
+    <p class="s-lead rv">Oxygen, nitrogen and the systems that carry them, from one Kenyan supplier.</p>
+    <ol class="steps">
+      <li class="rv"><small>01</small><h3>Produce</h3><p>Hewatele&rsquo;s own plants produce oxygen for health facilities, including those at Nakuru and Bungoma.</p></li>
+      <li class="rv d1"><small>02</small><h3>Deliver</h3><p>Liquid oxygen and nitrogen travel in bulk ISO tanks and cryogenic tankers, direct to hospitals.</p></li>
+      <li class="rv d2"><small>03</small><h3>Store</h3><p>Supply works with on-site bulk static cryogenic tanks of 1 to 30 tons.</p></li>
+      <li class="rv d3"><small>04</small><h3>Distribute</h3><p>Pipes, valves and outlets carry gases to points across a healthcare facility.</p></li>
+      <li class="rv d3"><small>05</small><h3>Patient</h3><p>Oxygen available, affordably, to every patient who needs it.</p></li>
+    </ol>
+    <div class="offer">
+      <h3 class="cap rv">What we supply</h3>
+      <article class="of rv"><h4>Liquid oxygen and nitrogen</h4><p>Supplied in portable bulk ISO tanks and custom-built rigid cryogenic tankers, delivered directly to hospitals and manufacturing facilities. Designed to work with on-site bulk static cryogenic tanks of 1 to 30 tons.</p><a href="#contact" data-need="Liquid oxygen or nitrogen">Ask about this</a></article>
+      <article class="of rv"><h4>Medical gas piping systems</h4><p>A network of pipes, valves and outlets that safely delivers oxygen, nitrous oxide, medical air and vacuum to points across a healthcare facility.</p><a href="#contact" data-need="Medical gas piping">Ask about this</a></article>
+      <article class="of rv"><h4>PSA oxygen plants</h4><p>Hewatele&rsquo;s own plants that produce oxygen for health facilities, including those at Nakuru and Bungoma.</p><a href="#contact" data-need="PSA plant">Ask about this</a></article>
     </div>
   </div>
 </section>
 
-<div class="mq" aria-hidden="true"><div class="mq-t">
-  <span>Medical oxygen<i></i></span><span>Liquid nitrogen<i></i></span><span>Gas piping<i></i></span><span>PSA plants<i></i></span>
-  <span>Medical oxygen<i></i></span><span>Liquid nitrogen<i></i></span><span>Gas piping<i></i></span><span>PSA plants<i></i></span>
-</div></div>
-
-<!-- 3 IMPACT -->
-<section class="s-sec s-blue" id="impact" aria-labelledby="impact-h">
+<!-- 3 REACH -->
+<section class="s-sec" id="impact" aria-labelledby="impact-h">
   <div class="s-w">
     <div class="s-eye rv">Reach</div>
-    <h2 class="s-h rv" id="impact-h">Reach that is measured in <em>patients</em>.</h2>
-    <div class="bento">
-      <div class="s-card b b1 rv"><div class="num" data-count="377">377</div><div class="lab">health facilities supplied</div></div>
-      <div class="s-card b b2 rv d1">
-        <div class="cap"><b>Sites Hewatele names</b><span>Nairobi head office &middot; Tatu City &middot; Nakuru &middot; Bungoma</span></div>
-        {{MAP}}
-      </div>
-      <div class="s-card b b3 rv"><div class="num" data-count="54000" data-fmt="1">54,000</div><div class="lab">beneficiaries</div></div>
-      <div class="s-card b b4 rv d1">
-        <div class="ring" id="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="tr" cx="75" cy="75" r="65"/><circle class="fg" cx="75" cy="75" r="65"/></svg><div class="c">27</div></div>
-        <div><div class="num"><span data-count="27">27</span> counties</div><div class="lab" style="margin-top:12px">reached, of Kenya&rsquo;s 47</div></div>
-      </div>
+    <h2 class="s-h rv sec-h" id="impact-h">Reach that is measured in patients<em>.</em></h2>
+    <div class="stats">
+      <div class="st rv"><div class="num" data-count="377">377</div><div class="lab">health facilities supplied</div></div>
+      <div class="st rv d1"><div class="num" data-count="54000" data-fmt="1">54,000</div><div class="lab">beneficiaries</div></div>
+      <div class="st rv d2"><div class="num"><span data-count="27">27</span></div><div class="lab">counties reached, of Kenya&rsquo;s 47</div></div>
     </div>
-    <p class="src">Impact figures from hewatele.org. Map shows named sites only, not coverage.</p>
+    <p class="src rv">Figures from hewatele.org. Named sites: Nairobi head office, Tatu City, Nakuru and Bungoma.</p>
   </div>
 </section>
 
-<!-- 4 VOICES -->
+<!-- 4 VOICES + PARTNERS -->
 <section class="s-sec s-light" id="voices" aria-labelledby="voices-h">
   <div class="s-w">
     <div class="s-eye rv">Testimonials</div>
-    <h2 class="s-h rv" id="voices-h">In their <em>words</em>.</h2>
-    <div class="vo rv" id="vo">
-      <figure class="s-card vq" id="vq" style="margin:0" aria-live="polite"><blockquote id="vqt"></blockquote><footer id="vqf"></footer></figure>
-      <div class="vl" role="tablist" aria-label="Testimonials">
-        <button class="vb" role="tab" aria-selected="true" data-i="0"><b>Debora Rogo</b><span>General Manager, Sagam Community Hospital</span><i></i></button>
-        <button class="vb" role="tab" aria-selected="false" data-i="1"><b>Natalie Opido</b><span>Co-founder, Disciples of Mercy</span><i></i></button>
-        <button class="vb" role="tab" aria-selected="false" data-i="2"><b>Margaret Kenyatta</b><span>Former First Lady of Kenya</span><i></i></button>
-      </div>
+    <h2 class="s-h rv sec-h" id="voices-h">In their words<em>.</em></h2>
+    <figure class="q-main rv"><blockquote>&ldquo;We could not use oxygen properly before for power problems and delivery issues.&rdquo;</blockquote><figcaption><b>Debora Rogo</b>General Manager, Sagam Community Hospital</figcaption></figure>
+    <div class="q-row">
+      <figure class="q-sm rv"><blockquote>&ldquo;Oxygen is so quick. And it&rsquo;s so easy. We don&rsquo;t refer anybody now for such problems.&rdquo;</blockquote><figcaption><b>Natalie Opido</b>Co-founder, Disciples of Mercy</figcaption></figure>
+      <figure class="q-sm rv d1"><blockquote>&ldquo;This plant demonstrates what we can achieve with the right partnerships between the government and the private sector.&rdquo;</blockquote><figcaption><b>Margaret Kenyatta</b>Former First Lady of Kenya</figcaption></figure>
+    </div>
+    <div class="pt rv">
+      <h3>Partners listed on hewatele.org</h3>
+      <ul>{{PARTNERS}}</ul>
     </div>
   </div>
 </section>
 
-<!-- 5 PARTNERS -->
-<section class="s-sec s-light grey" id="partners" aria-labelledby="partners-h" style="padding-bottom:110px">
-  <div class="s-w">
-    <div class="s-eye rv">Our trusted partners</div>
-    <h2 class="s-h rv" id="partners-h" style="max-width:760px">Working with health and development <em>institutions</em>.</h2>
-  </div>
-  <div class="pr">
-    <div class="pr-r rv"><div class="pr-t">{{CHIPS_A}}</div></div>
-    <div class="pr-r rv d1"><div class="pr-t">{{CHIPS_B}}</div></div>
-  </div>
-</section>
-
-<!-- 6 PLANT -->
+<!-- 5 PLANT -->
 <section class="s-sec" id="plant" aria-labelledby="plant-h">
   <div class="s-w pl">
-    <div class="s-card pl-v rv">{{PLANT}}<span class="tag">Illustration &middot; not a photograph</span></div>
     <div>
       <div class="s-eye rv">The Tatu City plant</div>
-      <h2 class="s-h rv" id="plant-h">Liquid oxygen, produced in <em>Kenya</em>.</h2>
+      <h2 class="s-h rv" id="plant-h">Liquid oxygen, produced in Kenya<em>.</em></h2>
       <p class="s-lead rv">Hewatele&rsquo;s liquid medical oxygen plant at Tatu Industrial Park, in the Tatu City Special Economic Zone.</p>
-      <ul class="tl rv">
-        <li><b>August 2024</b><span>Groundbreaking took place.</span></li>
-        <li><b>Planned capacity</b><span>20 tonnes a day.</span></li>
-      </ul>
       <div class="rv" style="margin-top:34px"><a class="s-btn" href="#contact" data-need="Liquid oxygen or nitrogen">Ask about bulk supply &rarr;</a></div>
+    </div>
+    <div class="pl-f">
+      <div class="rv"><b>August 2024</b><span>Groundbreaking took place</span></div>
+      <div class="rv d1"><b>20 tonnes a day</b><span>Planned capacity</span></div>
     </div>
   </div>
 </section>
 
-<!-- 7 CONTACT -->
+<!-- 6 CONTACT -->
 <section class="s-sec" id="contact" aria-labelledby="contact-h">
   <div class="s-w ct">
     <div class="ct-l">
@@ -360,7 +267,7 @@
       <small>Main line</small><a class="big" href="tel:+254716120120">+254 716 120 120</a>
       <small>Email</small><a class="big" href="mailto:info@hewatele.org">info@hewatele.org</a>
     </div>
-    <form class="s-card fm rq rv d1" id="rq" novalidate>
+    <form class="fm rq rv d1" id="rq" novalidate>
       <div class="r2"><div><label for="c1">Your name</label><input id="c1" name="Name" type="text" autocomplete="name"></div><div><label for="c2">Organisation or facility</label><input id="c2" name="Organisation or facility" type="text" autocomplete="organization"></div></div>
       <div class="r2"><div><label for="c3">Phone or email</label><input id="c3" name="Phone or email" type="text"></div><div><label for="c4">Town or county</label><input id="c4" name="Town or county" type="text"></div></div>
       <div><label for="c5">What do you need?</label><select id="c5" name="Need"><option>Medical oxygen</option><option>Liquid oxygen or nitrogen</option><option>Medical gas piping</option><option>PSA plant</option><option>Something else</option></select></div>
@@ -387,10 +294,8 @@
 (function(){
   var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
-  /* reveal */
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
   $$('.rv').forEach(function(n){io?io.observe(n):n.classList.add('in')});
-  /* word-by-word mandate */
   var m=$('.mand'),words=[];
   if(m){var src=m.getAttribute('data-words'),hl=false,out='';
     src.split(' ').forEach(function(w){var s=w.charAt(0)==='*',e=w.charAt(w.length-1)==='*';if(s){hl=true;w=w.slice(1)}if(e){w=w.slice(0,-1)}
@@ -399,41 +304,12 @@
     var upd=function(){var r=m.getBoundingClientRect(),vh=innerHeight,p=(vh*.85-r.top)/(r.height+vh*.35);p=Math.max(0,Math.min(1,p));
       var n=Math.round(p*words.length*1.05);words.forEach(function(w,i){w.classList.toggle('on',i<n)})};
     if(RM){words.forEach(function(w){w.classList.add('on')})}else{addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}}
-  /* pipeline */
-  var steps=[
-   ['Produce','Hewatele’s own plants produce oxygen for health facilities, including those at Nakuru and Bungoma.'],
-   ['Deliver','Liquid oxygen and nitrogen travel in portable bulk ISO tanks and custom-built rigid cryogenic tankers, delivered directly to hospitals and manufacturing facilities.'],
-   ['Store','Supply is designed to work with on-site bulk static cryogenic tanks of 1 to 30 tons.'],
-   ['Distribute','A network of pipes, valves and outlets safely delivers oxygen, nitrous oxide, medical air and vacuum to points across a healthcare facility.'],
-   ['Patient','The aim of the whole chain: oxygen available, affordably, to every patient who needs it.']];
-  var pn=$$('.p-n');
-  function pick(i){pn.forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});$('#pn').textContent='0'+(i+1);$('#pt').textContent=steps[i][0];$('#pp').textContent=steps[i][1]}
-  pn.forEach(function(b,i){b.addEventListener('click',function(){pick(i)});b.addEventListener('mouseenter',function(){pick(i)});b.addEventListener('focus',function(){pick(i)})});
-  pick(0);
-  /* count-up */
   var cn=$$('[data-count]');
   function fmt(n,f){return f?n.toLocaleString('en-US'):String(n)}
   var cio='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,to=+el.getAttribute('data-count'),f=el.getAttribute('data-fmt');
-      if(RM){el.textContent=fmt(to,f);return}var t0=null,d=1600;(function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=fmt(v,f);if(p<1)requestAnimationFrame(st)})(performance.now())})},{threshold:.4}):null;
+      if(RM){el.textContent=fmt(to,f);return}var t0=null,d=1400;(function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=fmt(v,f);if(p<1)requestAnimationFrame(st)})(performance.now())})},{threshold:.4}):null;
   cn.forEach(function(el){if(cio){el.textContent=fmt(0,el.getAttribute('data-fmt'));cio.observe(el)}});
-  var ring=$('#ring');if(ring&&io){var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ring.classList.add('in');rio.disconnect()}})},{threshold:.5});rio.observe(ring)}else if(ring){ring.classList.add('in')}
-  /* voices */
-  var Q=[['We could not use oxygen properly before for power problems and delivery issues.','Debora Rogo','General Manager, Sagam Community Hospital'],
-   ['Oxygen is so quick. And it’s so easy. We don’t refer anybody now for such problems.','Natalie Opido','Co-founder, Disciples of Mercy'],
-   ['This plant demonstrates what we can achieve with the right partnerships between the government and the private sector.','Margaret Kenyatta','Former First Lady of Kenya']];
-  var vb=$$('.vb'),vq=$('#vq'),cur=0,timer=null,vo=$('#vo');
-  function show(i,user){cur=i;vq.classList.add('sw');setTimeout(function(){$('#vqt').textContent=Q[i][0];$('#vqf').innerHTML='<b></b><span></span>';$('#vqf b').textContent=Q[i][1];$('#vqf span').textContent=Q[i][2];vq.classList.remove('sw')},RM?0:250);
-    vb.forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false');var bar=b.querySelector('i');bar.style.animation='none';void bar.offsetWidth;bar.style.animation=''});
-    if(user)stop();}
-  function start(){if(RM||timer)return;timer=setInterval(function(){show((cur+1)%3)},7000)}
-  function stop(){clearInterval(timer);timer=null}
-  $('#vqt').textContent=Q[0][0];$('#vqf').innerHTML='<b>'+Q[0][1]+'</b><span>'+Q[0][2]+'</span>';
-  vb.forEach(function(b,i){b.addEventListener('click',function(){show(i,true)})});
-  if(vo){vo.addEventListener('mouseenter',function(){stop();vo.classList.add('paused')});vo.addEventListener('mouseleave',function(){vo.classList.remove('paused');start()});
-    if('IntersectionObserver' in window){new IntersectionObserver(function(es){es[0].isIntersecting?start():stop()},{threshold:.3}).observe(vo)}else start();}
-  /* ask-about links preselect the need */
   $$('[data-need]').forEach(function(a){a.addEventListener('click',function(){var s=$('#c5');if(s)s.value=a.getAttribute('data-need')})});
-  /* form -> mailto */
   var f=$('#rq');if(f)f.addEventListener('submit',function(e){e.preventDefault();var l=[];[].forEach.call(f.elements,function(el){if(el.name&&el.value.trim())l.push(el.name+': '+el.value.trim())});
     location.href='mailto:info@hewatele.org?subject='+encodeURIComponent('Supply request')+'&body='+encodeURIComponent(l.join('\n'))});
 })();

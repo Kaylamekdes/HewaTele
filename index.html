@@ -371,126 +371,71 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
 .m-f svg{flex:0 0 40px;width:40px;height:40px;fill:none;stroke:var(--cy);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .m-f b{display:block;font-size:17px;font-weight:600}.m-f span{font-size:14px;color:var(--mut)}
 
-/* 2 supply */
-#supply .glowbg{right:-200px;top:200px;width:700px;height:700px;background:radial-gradient(closest-side,rgba(160,56,144,.22),transparent)}
-.pipe{position:relative;margin-top:64px;padding:0;overflow:visible}
-.p-track{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-.p-track::before{content:"";position:absolute;left:10%;right:10%;top:34px;height:2px;background:repeating-linear-gradient(90deg,rgba(111,208,242,.5) 0 8px,transparent 8px 16px)}
-.p-flow{position:absolute;left:10%;top:31px;width:60px;height:8px;border-radius:8px;background:linear-gradient(90deg,transparent,var(--cyl),transparent);filter:blur(1px);animation:flow 5s linear infinite}
-@keyframes flow{from{left:10%}to{left:calc(90% - 60px)}}
-.p-n{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;padding:0 6px 6px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-align:center}
-.p-i{width:70px;height:70px;border-radius:20px;background:var(--card);border:1px solid var(--bd2);display:grid;place-items:center;transition:all .3s}
-.p-n .tx{display:flex;flex-direction:column;align-items:center;gap:4px}
-.p-i svg{width:34px;height:34px;fill:none;stroke:var(--mut);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
-.p-n b{font-size:15px;font-weight:600;color:var(--mut);transition:color .3s}
-.p-n small{font-size:12px;letter-spacing:.1em;color:var(--dim)}
-.p-n:hover .p-i,.p-n[aria-selected=true] .p-i{border-color:var(--cyl);background:#0d2236;box-shadow:0 0 0 6px rgba(21,170,226,.12),0 18px 40px -14px rgba(21,170,226,.7)}
-.p-n:hover svg,.p-n[aria-selected=true] svg{stroke:var(--cyl)}
-.p-n:hover b,.p-n[aria-selected=true] b{color:#fff}
-.p-d{margin-top:40px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;padding:6px 0 6px 28px;border-left:3px solid var(--cy);min-height:96px}
-.p-d .num{font-family:Newsreader,Georgia,serif;font-size:48px;line-height:1;color:var(--cyl)}
-.p-d h3{margin:0 0 6px;font-size:19px;font-weight:600}.p-d p{margin:0;color:var(--mut);line-height:1.65;font-size:16px;max-width:760px}
-.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:84px}
-.ln{position:relative;padding:28px 0 0;border-top:3px solid var(--cy);display:flex;flex-direction:column;gap:16px;transition:transform .35s}
-.ln:nth-child(2){border-top-color:var(--pu)}
-.ln:hover{transform:translateY(-6px)}
-.ln .ic{width:auto;height:auto;display:block}
-.ln .ic svg{width:44px;height:44px;fill:none;stroke:var(--cy);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.ln h3{margin:6px 0 0;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1.1}
-.ln p{margin:0;color:var(--mut);line-height:1.65;font-size:15.5px;flex:1}
-.ln a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;color:var(--cyl)}
-.ln:nth-child(2) a{color:var(--pul)}
-.ln a::after{content:"\2192";transition:transform .25s}.ln a:hover::after{transform:translateX(5px)}
+/* ---- calm system: dark = supply, reach, plant, contact; light = about, voices ---- */
+.rule{border-top:1px solid var(--bd)}
+.sec-h{max-width:760px}
 
-/* marquee */
-.mq{position:relative;overflow:hidden;padding:30px 0;background:var(--pu)}
-.mq-t{display:flex;width:max-content;animation:mq 34s linear infinite;font-family:Newsreader,Georgia,serif;font-size:clamp(42px,7vw,96px);line-height:1.1;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.85)}
-.mq-t span{display:flex;align-items:center;gap:36px;padding-right:36px;white-space:nowrap}
-.mq-t i{width:12px;height:12px;border-radius:50%;background:#fff;display:block}
-.mq-t span:nth-child(odd){color:#fff;-webkit-text-stroke:0}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* supply */
+#supply{padding:150px 0 140px}
+.steps{list-style:none;margin:84px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:28px}
+.steps li{padding-top:22px;border-top:1px solid var(--bd2);transition:border-color .3s}
+.steps li:hover{border-top-color:var(--cyl)}
+.steps small{display:block;font-size:13px;letter-spacing:.14em;color:var(--cyl)}
+.steps h3{margin:14px 0 10px;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:28px;line-height:1.1}
+.steps p{margin:0;font-size:15px;line-height:1.6;color:var(--mut)}
+.offer{margin-top:130px;border-bottom:1px solid var(--bd2)}
+.offer h3.cap{margin:0 0 26px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.of{display:grid;grid-template-columns:1fr 1.3fr auto;gap:48px;align-items:start;padding:34px 0;border-top:1px solid var(--bd2)}
+.of h4{margin:0;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1.12}
+.of p{margin:4px 0 0;font-size:16px;line-height:1.65;color:var(--mut)}
+.of a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;color:var(--cyl);white-space:nowrap}
+.of a::after{content:"\2192";transition:transform .25s}.of a:hover::after{transform:translateX(5px)}
 
-/* 3 impact bento */
-.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(150px,auto);gap:18px;margin-top:64px}
-.b{position:relative;padding:26px 0 0;border-top:2px solid #05090F;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
-.b .num{font-family:Newsreader,Georgia,serif;line-height:.9;letter-spacing:-.03em}
-.b .lab{font-size:18px;font-weight:500;color:#05090F;padding-bottom:6px}
-.b1{grid-column:span 5;grid-row:span 2}
-.b1 .num{font-size:clamp(96px,13vw,190px);color:#05090F}
-.b2{grid-column:span 7;grid-row:span 2;padding:0;border:0;border-radius:26px;background:#06101c;box-shadow:0 30px 70px -30px rgba(5,9,15,.7)}
-.b2 .cap{position:absolute;right:28px;top:24px;z-index:2;text-align:right}.b2 .cap b{display:block;font-size:17px;font-weight:600}.b2 .cap span{font-size:13.5px;color:var(--mut)}
-.b2 svg.map{position:absolute;inset:0;width:100%;height:100%}
-.b3{grid-column:span 4}.b3 .num{font-size:78px}
-.b4{grid-column:span 8;flex-direction:row;align-items:center;gap:36px;justify-content:flex-start}
-.ring{position:relative;width:150px;height:150px;flex:0 0 150px}
-.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
-.ring circle{fill:none;stroke-width:11;stroke-linecap:round}
-.ring .tr{stroke:rgba(5,9,15,.18)}.ring .fg{stroke:#05090F;stroke-dasharray:408;stroke-dashoffset:408;transition:stroke-dashoffset 1.8s cubic-bezier(.2,.7,.2,1) .2s;}
-.in .ring .fg,.ring.in .fg{stroke-dashoffset:calc(408 - 408 * 27 / 47)}
-.ring .c{position:absolute;inset:0;display:grid;place-items:center;font-family:Newsreader,Georgia,serif;font-size:40px}
-.b4 .num{font-size:64px}
-.src{margin:30px 0 0;font-size:13.5px;color:rgba(5,9,15,.75)}
-.mk{fill:var(--cream)}.mk.o{fill:var(--o)}.mk.gg{fill:var(--g)}.mk.yy{fill:var(--y)}
-.mpl{font-size:11px;fill:#fff;font-family:Inter,sans-serif}
-.mpr{fill:none;stroke-width:1.5;opacity:.7;transform-box:fill-box;transform-origin:center;animation:ringp 3s ease-in-out infinite}
-@keyframes ringp{0%,100%{transform:scale(.8);opacity:.8}50%{transform:scale(1.4);opacity:.1}}
+/* reach */
+#impact{padding:140px 0 130px;border-top:1px solid var(--bd)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:84px}
+.st{padding-top:26px;border-top:1px solid var(--bd2)}
+.st .num{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(64px,8vw,112px);line-height:.95;letter-spacing:-.03em;color:#fff}
+.st .lab{margin-top:18px;font-size:17px;color:var(--mut);line-height:1.5}
+.src{margin:56px 0 0;font-size:14px;line-height:1.6;color:var(--dim);max-width:640px}
 
-/* 4 voices */
-.vo{display:grid;grid-template-columns:1.35fr .65fr;gap:20px;margin-top:60px}
-.vq{position:relative;padding:8px 40px 8px 0;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-.vq::before{content:"\201C";position:absolute;left:-8px;top:-70px;font-family:Newsreader,Georgia,serif;font-size:300px;line-height:1;color:var(--pu);opacity:.55}
-.vq blockquote{padding-top:70px}
-.vq blockquote{position:relative;margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(28px,3.3vw,44px);line-height:1.2;transition:opacity .4s}
-.vq footer{position:relative;margin-top:32px;font-size:15px;color:var(--mut);transition:opacity .4s}.vq footer b{display:block;color:#fff;font-size:17px;font-weight:600}
-.vq.sw blockquote,.vq.sw footer{opacity:0}
-.vl{display:flex;flex-direction:column;gap:0;justify-content:center}
-.vb{text-align:left;padding:26px 0 26px 22px;border:0;border-top:1px solid var(--bd2);background:none;color:var(--mut);font:inherit;cursor:pointer;position:relative;overflow:hidden;transition:all .3s}.vb:last-child{border-bottom:1px solid var(--bd2)}
-.vb b{display:block;color:#fff;font-size:16px;font-weight:600}.vb span{font-size:14px}
-.vb:hover{color:#fff}
-.vb[aria-selected=true]{color:#fff;background:linear-gradient(90deg,rgba(160,56,144,.28),transparent)}
-.vb i{position:absolute;left:0;top:0;height:2px;width:0;background:var(--cy)}
-.vb[aria-selected=true] i{animation:prog 7s linear forwards}
-.vo.paused .vb i{animation-play-state:paused}
-@keyframes prog{to{width:100%}}
+/* voices + partners (light) */
+#voices{padding:140px 0 120px}
+.q-main{margin:80px 0 0;max-width:980px}
+.q-main blockquote{margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(30px,3.8vw,52px);line-height:1.18;letter-spacing:-.012em}
+.q-main figcaption,.q-sm figcaption{margin-top:28px;font-size:15px;color:var(--mut)}
+.q-main figcaption b,.q-sm figcaption b{display:block;color:#17102A;font-size:16.5px;font-weight:600}
+.q-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:84px}
+.q-sm{margin:0;padding-top:28px;border-top:1px solid var(--bd2)}
+.q-sm blockquote{margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.2vw,28px);line-height:1.3}
+.pt{margin-top:120px;padding-top:44px;border-top:1px solid var(--bd2)}
+.pt h3{margin:0 0 26px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.pt ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 44px}
+.pt li{font-family:Newsreader,Georgia,serif;font-size:clamp(20px,2vw,26px);color:#3a3550}
 
-/* 5 partners */
-.pr{margin-top:56px;display:grid;gap:10px}
-.pr-r{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.pr-t{display:flex;gap:0;width:max-content;animation:mq 46s linear infinite;align-items:center}
-.pr-r:nth-child(2) .pr-t{animation-direction:reverse;animation-duration:54s}
-.pr-r:hover .pr-t{animation-play-state:paused}
-.chip{display:inline-flex;align-items:center;white-space:nowrap;font-family:Newsreader,Georgia,serif;font-size:clamp(26px,3vw,40px);color:#E8EEF7;padding:10px 0}
-.chip::after{content:'';width:9px;height:9px;border-radius:50%;background:var(--pu);margin:0 38px}
-.pr-t .chip:nth-child(3n+2)::after{background:var(--cy)}
+/* plant */
+#plant{padding:140px 0;border-top:1px solid var(--bd)}
+.pl{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}
+.pl-f{display:grid;gap:0}
+.pl-f div{padding:30px 0;border-top:1px solid var(--bd2)}.pl-f div:last-child{border-bottom:1px solid var(--bd2)}
+.pl-f b{display:block;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,60px);line-height:1;letter-spacing:-.02em;color:#fff}
+.pl-f span{display:block;margin-top:10px;font-size:16px;color:var(--mut)}
 
-/* 6 plant */
-.pl{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.pl-v{position:relative;aspect-ratio:1/.92;padding:0;overflow:visible}
-.pl-v svg{position:absolute;inset:0;width:100%;height:100%}
-.pl-v .tag{position:absolute;left:20px;bottom:18px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
-.tl{margin:34px 0 0;padding:0;list-style:none;display:grid;gap:0}
-.tl li{position:relative;padding:0 0 26px 34px;border-left:1px solid var(--bd2);margin-left:6px}
-.tl li::before{content:"";position:absolute;left:-7px;top:4px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--cyl)}
-.tl li:last-child{border-left-color:transparent;padding-bottom:0}
-.tl b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--cyl);margin-bottom:6px}.tl span{font-size:17px;line-height:1.55;color:var(--mut)}
-
-/* 7 contact */
-#contact{background:linear-gradient(155deg,#A03890 0%,#86297a 60%,#6d2062 100%)}
-#contact .s-eye{color:#fff}#contact .s-eye::before{background:#fff}#contact .s-h em{color:var(--cream)}#contact .s-lead{color:#F6E3F2}
-#contact::after{content:'';position:absolute;right:-180px;bottom:-220px;width:620px;height:620px;border-radius:50%;border:1px solid rgba(255,255,255,.25);box-shadow:0 0 0 70px rgba(255,255,255,.04),0 0 0 140px rgba(255,255,255,.03);pointer-events:none}
-.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+/* contact */
+#contact{background:var(--bg2);padding:140px 0;border-top:1px solid var(--bd)}
+.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.ct-l small{display:block;margin-top:34px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
 .ct-l a.big{display:flex;align-items:center;min-height:48px;font-size:26px;font-weight:500;letter-spacing:-.01em;transition:color .2s}
-.ct-l a.big:hover{color:var(--cream)}
-.ct-l small{display:block;margin-top:22px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#F1D5EC}
-.ct-l address{font-style:normal;margin-top:30px;font-size:15px;line-height:1.7;color:var(--mut)}
-.fm{position:relative;z-index:1;padding:0;display:grid;gap:22px}
-.fm .r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fm label{display:block;margin-bottom:4px;font-size:13.5px;color:#F6E3F2}
-.fm input,.fm select,.fm textarea{width:100%;min-height:50px;padding:12px 0;border-radius:0;border:0;border-bottom:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:inherit;font-size:17px}
+.ct-l a.big:hover{color:var(--cyl)}
+.fm{display:grid;gap:26px}
+.fm .r2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fm label{display:block;margin-bottom:2px;font-size:13.5px;color:var(--mut)}
+.fm input,.fm select,.fm textarea{width:100%;min-height:50px;padding:12px 0;border:0;border-bottom:1px solid var(--bd2);border-radius:0;background:transparent;color:#fff;font:inherit;font-size:17px}
 .fm textarea{resize:vertical}.fm select option{color:#000}
-.fm input:focus,.fm select:focus,.fm textarea:focus{border-bottom-color:var(--cream);outline:none}
-.fm .s-btn{background:#fff;color:#7c2a70;width:100%;min-height:56px;font-size:16.5px}
-.fm .hint{margin:0;font-size:13px;color:#F1D5EC;line-height:1.5}
+.fm input:focus,.fm select:focus,.fm textarea:focus{border-bottom-color:var(--cyl);outline:none}
+.fm .s-btn{width:100%;min-height:56px;font-size:16.5px}
+.s-body .fm button.s-btn{color:#0A1424}
+.fm .hint{margin:0;font-size:13px;color:var(--dim);line-height:1.5}
 
 /* footer */
 .ft{background:#03060B;border-top:1px solid var(--bd);padding:70px 0 40px}
@@ -505,33 +450,25 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
 .ft .lo a{display:inline-flex;align-items:center;min-height:44px;color:var(--mut)}.ft .lo a:hover{color:#fff}
 
 @media (max-width:980px){
-  .s-sec{padding:92px 0}.s-w{padding:0 22px}
-  .m-row,.vo,.pl,.ct{grid-template-columns:1fr}
-  .lines{grid-template-columns:1fr}
-  .bento{grid-template-columns:repeat(6,1fr)}
-  .b2 .cap{position:static;padding:24px 26px 0}.b2 svg.map{position:relative;inset:auto;height:300px;width:100%}
-  .lines{gap:44px}.vq{padding:8px 0}
-  .b1{grid-column:span 6;grid-row:auto}.b2{grid-column:span 6;grid-row:auto;min-height:0}.b3{grid-column:span 6}.b4{grid-column:span 6}
-  .p-track{grid-template-columns:1fr;gap:6px}.p-track::before,.p-flow{display:none}
-  .p-n{flex-direction:row;text-align:left;gap:16px;padding:10px 12px;border-radius:16px;align-items:center}
-  .p-n[aria-selected=true]{background:rgba(21,170,226,.07)}
-  .p-i{width:56px;height:56px;border-radius:16px;flex:0 0 56px}.p-n .tx{align-items:flex-start;gap:2px}
-  .pipe{padding:20px 14px}.p-d{grid-template-columns:1fr;gap:6px}
-  .vl{flex-direction:column}.vq{min-height:300px}
+  .s-sec{padding:96px 0!important}.s-w{padding:0 22px}
+  .m-row,.pl,.ct,.q-row{grid-template-columns:1fr;gap:44px}
+  .steps{grid-template-columns:1fr;gap:0;margin-top:56px}
+  .steps li{display:grid;grid-template-columns:48px 1fr;column-gap:12px;padding:24px 0}
+  .steps small{grid-row:1/3;padding-top:6px}.steps h3{margin:0 0 6px;font-size:26px}
+  .of{grid-template-columns:1fr;gap:12px;padding:28px 0}.offer{margin-top:84px}
+  .stats{grid-template-columns:1fr;gap:34px;margin-top:56px}
+  .q-main{margin-top:56px}.q-row{margin-top:56px}.pt{margin-top:84px}
+  .pl-f{margin-top:4px}
   .ft-g{grid-template-columns:1fr;gap:34px}
 }
 @media (max-width:560px){
   .fm .r2{grid-template-columns:1fr}
-  .b4{flex-direction:column;align-items:flex-start;gap:20px}
   .ct-l a.big{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){
   .js .rv{opacity:1;transform:none;transition:none}
-  .mq-t,.pr-t,.p-flow,.mpr,.vb i{animation:none!important}
   .mand .w{color:#fff!important}.mand .w.hl{color:var(--cyl)!important}
-  .ring .fg{transition:none;stroke-dashoffset:calc(408 - 408 * 27 / 47)}
-  .pr-r{overflow:visible;mask-image:none;-webkit-mask-image:none}.pr-t{flex-wrap:wrap;width:auto;justify-content:center}.pr-t [aria-hidden]{display:none}
-  .mq-t{flex-wrap:wrap}
+  .s-light .mand .w{color:#17102A!important}.s-light .mand .w.hl{color:var(--pu)!important}
 }
 </style>
 
@@ -559,104 +496,74 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
 
 <!-- 2 SUPPLY -->
 <section class="s-sec" id="supply" aria-labelledby="supply-h">
-  <div class="glowbg" aria-hidden="true"></div>
   <div class="s-w">
     <div class="s-eye rv">How supply works</div>
-    <h2 class="s-h rv" id="supply-h">From plant to patient<em>.</em></h2>
-    <p class="s-lead rv">Oxygen, nitrogen and the systems that carry them, from one Kenyan supplier. Select a stage to see how it works.</p>
-
-    <div class="pipe rv" id="pipe">
-      <div class="p-track" role="tablist" aria-label="Supply stages">
-        <span class="p-flow" aria-hidden="true"></span>
-        <button class="p-n" role="tab" aria-selected="true" data-i="0"><span class="p-i"><svg viewBox="0 0 40 40"><path d="M5 33V17l9 5v-5l9 5v-5l9 5V7h3v26z"/><path d="M5 33h30"/></svg></span><span class="tx"><small>01</small><b>Produce</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="1"><span class="p-i"><svg viewBox="0 0 40 40"><rect x="3" y="12" width="26" height="13" rx="6.5"/><path d="M29 17h5l3 4v4h-8"/><circle cx="11" cy="30" r="3"/><circle cx="31" cy="30" r="3"/></svg></span><span class="tx"><small>02</small><b>Deliver</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="2"><span class="p-i"><svg viewBox="0 0 40 40"><path d="M10 10c0-3 20-3 20 0v20c0 3-20 3-20 0z"/><path d="M10 10c0 3 20 3 20 0M10 20c0 3 20 3 20 0"/></svg></span><span class="tx"><small>03</small><b>Store</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="3"><span class="p-i"><svg viewBox="0 0 40 40"><path d="M4 12h14v16h18"/><circle cx="18" cy="12" r="3"/><circle cx="18" cy="28" r="3"/><path d="M30 24v8M26 24h8"/></svg></span><span class="tx"><small>04</small><b>Distribute</b></span></button>
-        <button class="p-n" role="tab" aria-selected="false" data-i="4"><span class="p-i"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M20 13v14M13 20h14"/></svg></span><span class="tx"><small>05</small><b>Patient</b></span></button>
-      </div>
-      <div class="p-d" aria-live="polite"><div class="num" id="pn">01</div><div><h3 id="pt">Produce</h3><p id="pp"></p></div></div>
-    </div>
-
-    <div class="lines">
-      <article class="s-card ln rv"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="12" width="26" height="13" rx="6.5"/><path d="M29 17h5l3 4v4h-8"/><circle cx="11" cy="30" r="3"/><circle cx="31" cy="30" r="3"/></svg></div><h3>Liquid oxygen and nitrogen</h3><p>Supplied in portable bulk ISO tanks and custom-built rigid cryogenic tankers, delivered directly to hospitals and manufacturing facilities. Designed to work with on-site bulk static cryogenic tanks of 1 to 30 tons.</p><a href="#contact" data-need="Liquid oxygen or nitrogen">Ask about this</a></article>
-      <article class="s-card ln rv d1"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 12h14v16h18"/><circle cx="18" cy="12" r="3"/><circle cx="18" cy="28" r="3"/><path d="M30 24v8M26 24h8"/></svg></div><h3>Medical gas piping systems</h3><p>A network of pipes, valves and outlets that safely delivers oxygen, nitrous oxide, medical air and vacuum to points across a healthcare facility.</p><a href="#contact" data-need="Medical gas piping">Ask about this</a></article>
-      <article class="s-card ln rv d2"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33V17l9 5v-5l9 5v-5l9 5V7h3v26z"/><path d="M5 33h30"/></svg></div><h3>PSA oxygen plants</h3><p>Hewatele&rsquo;s own plants that produce oxygen for health facilities, including those at Nakuru and Bungoma.</p><a href="#contact" data-need="PSA plant">Ask about this</a></article>
+    <h2 class="s-h rv sec-h" id="supply-h">From plant to patient<em>.</em></h2>
+    <p class="s-lead rv">Oxygen, nitrogen and the systems that carry them, from one Kenyan supplier.</p>
+    <ol class="steps">
+      <li class="rv"><small>01</small><h3>Produce</h3><p>Hewatele&rsquo;s own plants produce oxygen for health facilities, including those at Nakuru and Bungoma.</p></li>
+      <li class="rv d1"><small>02</small><h3>Deliver</h3><p>Liquid oxygen and nitrogen travel in bulk ISO tanks and cryogenic tankers, direct to hospitals.</p></li>
+      <li class="rv d2"><small>03</small><h3>Store</h3><p>Supply works with on-site bulk static cryogenic tanks of 1 to 30 tons.</p></li>
+      <li class="rv d3"><small>04</small><h3>Distribute</h3><p>Pipes, valves and outlets carry gases to points across a healthcare facility.</p></li>
+      <li class="rv d3"><small>05</small><h3>Patient</h3><p>Oxygen available, affordably, to every patient who needs it.</p></li>
+    </ol>
+    <div class="offer">
+      <h3 class="cap rv">What we supply</h3>
+      <article class="of rv"><h4>Liquid oxygen and nitrogen</h4><p>Supplied in portable bulk ISO tanks and custom-built rigid cryogenic tankers, delivered directly to hospitals and manufacturing facilities. Designed to work with on-site bulk static cryogenic tanks of 1 to 30 tons.</p><a href="#contact" data-need="Liquid oxygen or nitrogen">Ask about this</a></article>
+      <article class="of rv"><h4>Medical gas piping systems</h4><p>A network of pipes, valves and outlets that safely delivers oxygen, nitrous oxide, medical air and vacuum to points across a healthcare facility.</p><a href="#contact" data-need="Medical gas piping">Ask about this</a></article>
+      <article class="of rv"><h4>PSA oxygen plants</h4><p>Hewatele&rsquo;s own plants that produce oxygen for health facilities, including those at Nakuru and Bungoma.</p><a href="#contact" data-need="PSA plant">Ask about this</a></article>
     </div>
   </div>
 </section>
 
-<div class="mq" aria-hidden="true"><div class="mq-t">
-  <span>Medical oxygen<i></i></span><span>Liquid nitrogen<i></i></span><span>Gas piping<i></i></span><span>PSA plants<i></i></span>
-  <span>Medical oxygen<i></i></span><span>Liquid nitrogen<i></i></span><span>Gas piping<i></i></span><span>PSA plants<i></i></span>
-</div></div>
-
-<!-- 3 IMPACT -->
-<section class="s-sec s-blue" id="impact" aria-labelledby="impact-h">
+<!-- 3 REACH -->
+<section class="s-sec" id="impact" aria-labelledby="impact-h">
   <div class="s-w">
     <div class="s-eye rv">Reach</div>
-    <h2 class="s-h rv" id="impact-h">Reach that is measured in <em>patients</em>.</h2>
-    <div class="bento">
-      <div class="s-card b b1 rv"><div class="num" data-count="377">377</div><div class="lab">health facilities supplied</div></div>
-      <div class="s-card b b2 rv d1">
-        <div class="cap"><b>Sites Hewatele names</b><span>Nairobi head office &middot; Tatu City &middot; Nakuru &middot; Bungoma</span></div>
-        <svg class="map" viewBox="40 262 320 230" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Kenya outline with Bungoma, Nakuru, Tatu City and Nairobi marked"><defs><pattern id="dg" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="rgba(255,255,255,.07)"/></pattern><linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(21,170,226,.20)"/><stop offset="1" stop-color="rgba(160,56,144,.14)"/></linearGradient></defs><rect x="-200" y="-200" width="1000" height="1200" fill="url(#dg)"/><path d="M64.98,412.646L58.616,412.646L48.011,412.646L37.617,412.646L27.224,412.646L16.618,412.646L6.225,412.646L-4.381,412.646L-14.774,412.646L-25.168,412.646L-35.773,412.646L-46.167,412.646L-56.773,412.646L-67.166,412.646L-77.56,412.646L-88.165,412.646L-98.559,412.646L-108.952,412.646L-115.315,412.646L-116.376,412.441L-117.225,412.134L-121.255,412.953L-125.285,415.51L-129.739,416.635L-134.406,416.123L-135.042,416.43L-137.375,416.328L-140.769,416.226L-143.739,416.839L-146.072,419.192L-148.617,422.976L-152.859,427.477L-156.253,431.364L-159.011,434.228L-165.586,438.831L-169.192,440.16L-170.889,439.956L-171.949,439.137L-174.071,433.205L-175.343,432.284L-188.07,435.251L-189.979,435.353L-189.767,433.512L-190.615,419.601L-190.827,411.111L-189.131,405.793L-188.282,399.656L-188.07,394.337L-185.737,385.131L-186.585,379.608L-183.616,360.276L-182.767,357.105L-181.707,347.797L-179.798,344.934L-178.101,343.808L-175.98,338.08L-171.737,328.875L-168.768,324.17L-169.404,313.839L-168.98,306.884L-168.344,305.247L-162.192,302.69L-154.132,296.246L-150.95,288.575L-146.072,283.767L-136.951,280.597L-136.739,280.597L-109.376,254.412L-96.65,240.297L-91.135,233.137L-90.923,230.477L-89.862,227.102L-92.195,224.443L-94.741,221.988L-95.589,219.84L-97.922,218.715L-101.316,218.715L-103.437,217.18L-105.77,214.01L-108.316,211.964L-116.164,212.168L-122.103,208.895L-122.103,204.497L-119.558,195.803L-115.103,185.779L-114.891,183.12L-115.528,180.767L-116.588,178.721L-118.709,176.676L-120.618,174.323L-119.134,167.163L-116.164,160.106L-113.831,156.628L-111.497,152.741L-112.346,149.468L-115.528,147.934L-113.831,144.763L-110.225,139.444L-103.225,134.125L-97.074,130.546L-93.044,130.546L-84.983,133.307L-77.772,136.683L-73.742,136.887L-69.075,135.455L-59.106,129.523L-56.773,131.364L-53.803,135.046L-50.621,140.979L-44.258,143.74L-41.288,145.581L-39.167,146.195L-37.895,145.684L-35.561,140.979L-32.804,138.421L-27.289,135.148L-15.623,132.591L-7.35,131.875L-3.745,131.262L2.195,129.727L11.528,124.92L20.86,131.159L30.83,132.387L40.587,132.284L43.556,130.443L45.253,129.011L55.435,118.783L69.222,104.872L78.555,124.408L81.525,125.534L81.1,127.272L80.464,128.909L86.403,133.614L93.827,136.069L96.372,138.421L96.797,141.081L94.251,152.537L94.675,155.707L97.009,167.163L101.463,169.72L105.493,181.279L113.341,186.086L114.402,187.518L116.311,193.144L118.644,199.178L120.553,200.61L121.614,201.019L123.947,207.463L122.674,211.146L124.583,222.192L127.553,232.012L128.189,243.877L128.401,249.093L128.189,252.264L127.553,256.764L126.068,259.322L123.523,261.879L120.765,265.868L118.432,270.061L116.947,272.209L118.008,278.551L117.796,280.188L117.159,281.006L113.553,282.029L108.887,283.767L106.13,285.404L102.312,288.677L99.13,292.155L94.888,302.486L87.888,310.464L86.827,313.123L80.252,317.93L77.282,323.761L75.373,331.023L72.828,336.239L67.313,343.297L66.04,354.548L66.252,377.051L64.768,402.52Z" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M394.602,717.351L399.056,729.932L398.42,732.284L395.238,733.716L393.541,733.819L391.632,731.773L390.148,727.579L387.814,728.602L383.784,723.488L379.542,723.283L375.936,717.249L377.421,712.032L376.572,703.031L381.027,698.428L383.572,690.655L386.33,695.973L386.966,704.156L390.784,713.873L393.966,716.839ZM416.237,642.581L416.662,645.65L415.601,648.411L415.813,657.31L415.601,663.242L412.207,671.425L409.45,674.289L406.905,673.471L404.995,672.141L403.299,669.891L406.48,654.855L404.995,643.911L411.359,644.934ZM7.073,907.804L3.679,906.27L-2.684,902.792L-11.381,899.826L-18.38,896.348L-21.562,893.075L-28.35,891.746L-34.077,891.234L-39.591,888.166L-45.106,887.757L-50.621,887.041L-51.682,884.995L-51.894,880.392L-53.803,879.267L-57.833,878.04L-62.287,878.142L-64.833,878.756L-66.318,878.449L-69.924,875.789L-73.317,872.414L-74.59,866.993L-79.681,863.413L-85.408,860.651L-101.528,860.958L-104.074,860.14L-107.892,857.378L-112.346,852.878L-116.164,847.661L-119.134,840.603L-120.83,836.308L-122.527,831.091L-126.557,823.215L-132.072,812.066L-136.315,802.963L-140.981,793.144L-142.89,785.984L-146.496,778.005L-152.435,768.186L-155.405,764.402L-158.798,761.026L-167.283,754.378L-176.828,747.832L-182.131,743.433L-189.131,730.341L-192.1,725.534L-194.009,717.249L-195.706,708.554L-195.07,705.077L-188.706,693.928L-188.07,690.757L-188.918,686.461L-191.888,677.562L-194.221,671.834L-195.918,666.822L-199.1,658.537L-203.766,647.184L-204.827,642.172L-204.827,638.49L-202.281,628.67L-200.16,618.544L-200.16,615.68L-181.707,616.089L-178.525,613.839L-168.131,607.395L-156.253,594.303L-153.92,588.779L-149.253,580.392L-144.375,576.301L-142.678,573.334L-141.405,568.834L-139.921,565.049L-133.769,559.322L-127.83,555.026L-128.254,553.184L-129.103,551.957L-128.042,550.832L-124.861,548.582L-118.497,546.536L-117.225,542.138L-117.225,537.228L-118.285,534.364L-118.073,531.193L-119.134,529.454L-123.164,528.943L-129.315,526.488L-134.618,525.465L-138.224,524.033L-139.496,522.908L-139.921,519.942L-139.072,516.669L-138.436,515.748L-137.163,512.271L-139.496,510.225L-139.921,509.202L-138.86,507.566L-133.557,496.519L-132.284,494.985L-129.951,494.78L-126.345,493.45L-122.952,492.837L-119.982,493.348L-118.073,492.734L-116.164,491.302L-114.679,487.006L-113.406,479.847L-114.043,474.016L-116.8,469.516L-117.437,462.561L-116.164,453.355L-117.225,445.684L-120.194,439.547L-123.164,435.864L-127.83,434.125L-135.042,424.715L-137.375,420.215L-136.951,417.351L-135.042,416.43L-134.406,416.123L-129.739,416.635L-125.285,415.51L-121.255,412.953L-117.225,412.134L-116.376,412.441L-115.315,412.646L-108.952,412.646L-98.559,412.646L-88.165,412.646L-77.56,412.646L-67.166,412.646L-56.773,412.646L-46.167,412.646L-35.773,412.646L-25.168,412.646L-14.774,412.646L-4.381,412.646L6.225,412.646L16.618,412.646L27.224,412.646L37.617,412.646L48.011,412.646L58.616,412.646L64.98,412.646L69.434,412.646L73.676,414.794L78.343,417.453L91.07,424.511L103.584,431.466L116.099,438.524L128.613,445.479L141.128,452.537L153.855,459.492L166.369,466.55L178.884,473.607L191.399,480.563L203.913,487.62L216.64,494.576L229.155,501.633L241.669,508.588L254.184,515.646L266.911,522.601L279.425,529.659L285.364,533.034L286.213,534.466L287.273,540.808L287.91,544.797L287.697,548.377L284.304,554.31L283.243,557.48L283.243,559.628L284.092,560.447L286.849,560.753L289.394,562.185L290.243,563.311L292.152,567.811L294.485,570.061L299.788,573.846L308.697,580.392L317.817,586.938L326.938,593.382L335.847,599.928L344.968,606.475L354.089,612.919L362.997,619.465L372.118,626.011L376.572,629.182L378.269,630L377.209,635.012L372.542,646.979L372.33,651.991L370.421,657.924L368.724,661.81L364.058,678.687L360.028,685.029L354.725,699.86L353.664,711.214L356.846,719.192L357.907,726.556L364.27,733.921L369.149,736.478L372.754,739.853L378.694,747.422L382.299,755.094L393.117,758.878L397.359,767.368L395.875,773.3L390.784,778.21L386.118,786.086L382.299,796.519L382.087,812.373L384.845,810.02L390.572,813.907L391.208,825.568L385.269,839.274L383.572,845.615L383.148,851.036L387.602,867.402L393.966,875.687L393.541,878.346L391.845,880.494L403.086,895.223L402.026,908.009L406.268,917.93L408.177,926.522L410.935,933.171L411.359,937.671L407.965,942.786L416.237,944.013L420.904,948.207L423.237,952.196L429.176,951.991L432.358,954.651L437.024,956.901L446.994,963.549L449.751,966.925L450.812,968.868L451.448,970.095L444.66,975.21L434.055,983.29L423.449,991.166L413.48,996.485L406.268,999.042L398.42,1000.372L391.208,1003.747L384.209,1008.861L375.3,1011.521L364.482,1011.521L353.24,1015.203L341.998,1022.056L335.423,1026.045L324.817,1020.01L316.757,1018.067L307.424,1018.271L301.697,1019.09L299.576,1020.317L297.879,1023.999L296.394,1030.034L290.243,1035.864L279.425,1041.49L269.456,1043.536L260.335,1042.104L254.184,1039.853L251.002,1036.58L246.124,1035.046L239.972,1035.353L234.033,1037.603L228.306,1042.001L218.973,1043.842L206.459,1043.331L199.883,1041.183L198.823,1037.603L193.308,1033.307L183.338,1028.5L175.914,1028.398L171.036,1033L166.794,1035.967L162.763,1037.194L159.37,1037.296L156.188,1036.376L154.279,1036.069L140.28,1035.557L127.129,1035.762L126.704,1033.716L125.856,1029.011L123.099,1024.818L120.765,1022.363L117.796,1021.749L116.311,1021.851L115.038,1019.908L113.553,1015.714L111.22,1012.134L108.251,1009.168L106.554,1006.406L105.917,1003.849L106.342,1001.088L109.099,994.235L109.948,989.427L109.735,984.62L108.251,979.608L105.069,973.675L105.493,972.039L104.433,967.947L104.221,965.084L104.857,961.606L104.221,957.003L101.463,947.081L101.463,944.524L98.706,939.717L90.009,928.363L89.585,926.931L75.798,915.476L70.495,913.021L68.374,915.169L67.737,917.112L68.374,920.794L67.949,922.636L67.313,923.454L64.131,923.352L62.01,922.942L56.92,919.874L52.889,919.056L42.92,919.669L39.314,920.385L36.557,919.669L31.254,914.453L25.103,913.328L19.376,913.021L10.255,907.088L8.134,907.395ZM407.117,823.624L403.935,824.34L402.662,823.624L400.753,821.169L404.147,819.021L407.541,815.032L415.177,808.998L417.722,805.111L418.783,804.293L418.146,808.895L413.904,819.021L410.086,819.737Z" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M145.37,30L144.522,28.875L139.219,24.681L134.34,19.26L131.371,13.328L128.613,8.418L127.129,-2.629L123.523,-9.379L120.129,-17.665L114.826,-33.416L112.493,-38.837L108.251,-42.52L103.796,-45.895L99.13,-52.85L87.039,-59.09L82.585,-63.897L74.525,-72.182L72.404,-76.376L71.979,-80.569L69.434,-84.456L64.98,-88.854L50.98,-98.367L47.162,-99.594L42.072,-100.617L34.86,-101.538L25.103,-103.686L16.618,-107.368L12.588,-110.027L11.74,-111.868L12.588,-114.937L15.558,-120.153L21.497,-132.632L25.527,-141.122L28.284,-143.577L35.92,-144.19L43.981,-143.883L49.708,-143.27L57.98,-143.167L67.949,-143.883L71.767,-146.747L74.949,-149.918L76.222,-152.066L76.646,-157.692L76.646,-162.09L76.01,-179.171L75.585,-189.605L75.161,-201.469L75.373,-203.924L75.373,-206.993L77.707,-219.676L80.04,-227.041L81.525,-230.825L87.888,-242.997L88.948,-246.884L89.161,-250.464L86.827,-266.727L90.857,-274.398L96.16,-282.07L100.615,-285.343L104.433,-287.491L106.13,-286.57L110.372,-283.092L116.099,-279.615L118.856,-280.331L122.674,-283.399L125.644,-286.57L125.22,-292.298L127.765,-304.061L127.341,-310.811L130.098,-319.301L133.068,-331.166L134.553,-338.633L136.249,-342.622L144.522,-350.907L151.522,-362.67L156.188,-371.159L164.672,-385.172L169.127,-390.184L172.733,-392.434L178.036,-393.866L187.793,-395.094L194.792,-396.321L195.853,-398.06L196.489,-400.924L196.489,-407.163L197.974,-417.903L200.944,-428.336L204.55,-436.314L206.671,-439.894L209.004,-443.372L211.549,-449.304L214.943,-461.988L214.731,-470.58L219.397,-486.434L220.458,-486.536L228.518,-489.4L236.366,-489.911L244.002,-487.866L248.881,-487.354L251.214,-488.377L253.335,-491.036L255.244,-495.23L258.426,-497.583L262.668,-498.094L268.183,-493.287L277.304,-480.501L279.637,-479.785L281.122,-480.092L285.576,-490.32L289.182,-498.299L295.758,-513.028L299.576,-521.517L302.97,-519.062L306.575,-514.766L310.393,-512.721L314.636,-511.493L316.757,-511.289L319.302,-509.55L328.635,-499.015L331.817,-496.56L336.059,-496.355L354.301,-499.731L365.118,-505.868L366.603,-508.323L369.573,-508.323L373.179,-505.561L374.663,-503.004L376.997,-499.526L381.239,-499.015L391.632,-501.469L396.511,-502.901L400.965,-501.674L406.48,-500.753L409.874,-500.753L417.934,-497.276L427.904,-498.401L432.57,-498.196L437.237,-496.662L445.085,-491.241L455.054,-484.593L469.478,-479.785L472.447,-477.842L479.447,-470.273L490.265,-455.748L504.476,-441.838L519.96,-430.893L528.233,-423.222L533.748,-413.914L539.262,-405.424L544.777,-401.845L549.868,-398.878L555.383,-392.434L559.201,-387.116L564.292,-380.979L558.565,-372.591L550.717,-361.34L541.808,-348.35L539.05,-345.077L531.202,-337.201L529.717,-334.951L528.233,-329.223L528.233,-318.892L529.293,-305.595L530.142,-293.423L534.596,-291.991L539.475,-291.071L545.202,-292.707L551.777,-294.037L560.262,-294.855L569.382,-297.31L574.897,-299.356L580.624,-299.151L585.715,-297.003L588.26,-295.06L591.866,-294.446L596.321,-294.548L595.472,-292.196L592.927,-288.82L589.745,-285.445L586.988,-281.967L580.836,-272.25L580.624,-271.023L581.473,-269.079L584.654,-264.579L588.26,-257.419L590.169,-250.771L591.654,-247.6L595.896,-243.917L601.836,-236.348L605.017,-231.234L611.593,-228.575L613.926,-222.131L618.804,-212.618L624.107,-205.049L629.41,-199.117L635.137,-196.764L637.47,-196.56L649.561,-185.615L658.894,-177.228L661.227,-175.898L677.984,-170.375L697.074,-164.136L712.558,-159.021L732.072,-152.578L751.587,-146.236L769.616,-140.201L795.07,-131.609L815.645,-124.756L831.977,-119.335L835.371,-117.596L854.673,-117.596L874.187,-117.596L894.338,-117.596L879.702,-103.583L863.37,-87.729L845.977,-71.159L834.947,-60.419L817.341,-43.44L802.706,-29.223L787.434,-13.778L773.858,0.235L756.041,19.567L744.587,32.148L726.557,51.787L715.315,64.163L713.619,64.879L697.286,63.958L681.59,63.038L661.439,61.81L659.318,61.913L653.379,63.038L649.773,64.163L635.349,67.538L632.592,68.357L620.714,73.675L608.411,79.915L601.836,84.722L596.957,91.677L594.836,96.587L592.503,98.735L588.685,100.678L563.019,105.384L555.383,105.997L543.505,109.782L537.141,116.021L535.232,119.192L526.536,119.09L511.476,120.01L505.112,121.033L501.931,121.238L496.204,121.238L491.325,120.113L488.143,118.374L484.325,114.487L475.629,106.713L469.265,101.804L455.266,107.429L442.751,113.055L424.934,120.931L414.965,126.659L411.783,132.387L403.935,142.717L396.935,149.161L394.39,149.98L378.481,148.548L372.754,147.32L363.422,146.093L350.695,143.842L342.21,141.49L332.877,141.183L319.726,140.365L311.454,138.626L303.182,132.796L292.364,125.84L281.334,118.681L269.88,111.316L256.517,102.929L241.881,93.621L238.487,92.7L237.003,92.496L221.094,92.087L204.55,91.677L193.308,91.371L189.914,90.348L187.156,88.2L183.763,81.347L179.52,76.437L174.642,70.3L174.218,61.913L175.49,52.707L176.763,49.741L176.127,46.672L176.127,42.581L173.581,38.694L157.249,34.296L154.491,34.603L151.946,36.239L148.764,37.467L146.643,36.342L145.158,34.705L145.158,31.943Z" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M514.445,453.457L514.87,448.65L513.809,446.195L508.294,438.933L497.901,425.431L489.84,415.305L481.78,404.872L481.78,396.485L481.78,371.63L481.568,322.022L481.356,272.312L481.144,222.704L481.144,197.849L480.932,187.722L481.78,186.086L491.113,176.983L503.203,164.913L519.324,142.001L528.021,129.523L535.232,119.192L537.141,116.021L543.505,109.782L555.383,105.997L563.019,105.384L588.685,100.678L592.503,98.735L594.836,96.587L596.957,91.677L601.836,84.722L608.411,79.915L620.714,73.675L632.592,68.357L635.349,67.538L649.773,64.163L653.379,63.038L659.318,61.913L661.439,61.81L681.59,63.038L697.286,63.958L713.619,64.879L715.315,64.163L726.557,51.787L744.587,32.148L756.041,19.567L773.858,0.235L787.434,-13.778L802.706,-29.223L817.341,-43.44L834.947,-60.419L845.977,-71.159L863.37,-87.729L879.702,-103.583L894.338,-117.596L903.035,-130.893L911.519,-143.883L920.852,-157.794L931.882,-174.671L942.275,-190.423L950.76,-203.311L950.76,-209.959L950.76,-224.279L950.76,-234.098L950.76,-261.204L950.76,-277.671L950.76,-293.525L950.76,-309.789L958.184,-310.505L977.274,-314.698L992.334,-321.142L1019.908,-325.745L1040.908,-337.405L1044.513,-343.031L1050.877,-350.191L1059.998,-352.543L1083.542,-344.156L1087.36,-343.542L1085.875,-338.428L1085.239,-333.314L1080.36,-324.313L1077.179,-314.289L1079.512,-299.049L1080.573,-274.296L1079.936,-270.716L1078.451,-267.238L1077.815,-264.374L1075.27,-263.454L1074.209,-261.817L1076.118,-261.204L1083.33,-263.863L1083.33,-266.829L1083.754,-268.261L1089.693,-264.988L1094.148,-263.658L1095.208,-260.488L1094.996,-258.442L1088.209,-259.362L1084.603,-260.999L1074.421,-258.34L1068.27,-255.373L1066.361,-250.566L1064.876,-231.132L1062.543,-218.551L1061.907,-201.981L1053.846,-190.934L1050.877,-183.161L1038.786,-167.613L1032.211,-154.316L1030.302,-147.77L1019.484,-129.564L1004.636,-115.551L999.334,-97.753L994.031,-86.502L988.092,-76.376L974.941,-58.271L968.365,-45.793L959.881,-24.006L957.335,-10.198L933.791,29.795L909.398,61.708L894.126,88.609L866.764,119.806L829.432,160.003L780.646,207.77L767.495,217.487L714.043,246.945L679.469,271.596L661.863,288.37L643.197,302.997L628.562,316.908L584.018,363.958L579.352,368.357L575.109,372.55L569.382,380.426L565.564,383.597L554.959,396.996L548.383,404.054L540.747,410.907L537.778,415.714L535.444,421.34L532.899,424.511L526.324,437.808L520.384,446.604Z" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="None" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M482.841,480.767L480.507,481.279L481.78,477.903L488.143,473.505L490.901,474.528L491.325,475.551L491.113,476.369L490.052,477.289ZM64.98,412.646L64.768,402.52L66.252,377.051L66.04,354.548L67.313,343.297L72.828,336.239L75.373,331.023L77.282,323.761L80.252,317.93L86.827,313.123L87.888,310.464L94.888,302.486L99.13,292.155L102.312,288.677L106.13,285.404L108.887,283.767L113.553,282.029L117.159,281.006L117.796,280.188L118.008,278.551L116.947,272.209L118.432,270.061L120.765,265.868L123.523,261.879L126.068,259.322L127.553,256.764L128.189,252.264L128.401,249.093L128.189,243.877L127.553,232.012L124.583,222.192L122.674,211.146L123.947,207.463L121.614,201.019L120.553,200.61L118.644,199.178L116.311,193.144L114.402,187.518L113.341,186.086L105.493,181.279L101.463,169.72L97.009,167.163L94.675,155.707L94.251,152.537L96.797,141.081L96.372,138.421L93.827,136.069L86.403,133.614L80.464,128.909L81.1,127.272L81.525,125.534L78.555,124.408L69.222,104.872L81.1,93.212L92.979,81.347L108.463,66.311L122.462,52.503L134.553,40.638L145.37,30L145.158,31.943L145.158,34.705L146.643,36.342L148.764,37.467L151.946,36.239L154.491,34.603L157.249,34.296L173.581,38.694L176.127,42.581L176.127,46.672L176.763,49.741L175.49,52.707L174.218,61.913L174.642,70.3L179.52,76.437L183.763,81.347L187.156,88.2L189.914,90.348L193.308,91.371L204.55,91.677L221.094,92.087L237.003,92.496L238.487,92.7L241.881,93.621L256.517,102.929L269.88,111.316L281.334,118.681L292.364,125.84L303.182,132.796L311.454,138.626L319.726,140.365L332.877,141.183L342.21,141.49L350.695,143.842L363.422,146.093L372.754,147.32L378.481,148.548L394.39,149.98L396.935,149.161L403.935,142.717L411.783,132.387L414.965,126.659L424.934,120.931L442.751,113.055L455.266,107.429L469.265,101.804L475.629,106.713L484.325,114.487L488.143,118.374L491.325,120.113L496.204,121.238L501.931,121.238L505.112,121.033L511.476,120.01L526.536,119.09L535.232,119.192L528.021,129.523L519.324,142.001L503.203,164.913L491.113,176.983L481.78,186.086L480.932,187.722L481.144,197.849L481.144,222.704L481.356,272.312L481.568,322.022L481.78,371.63L481.78,396.485L481.78,404.872L489.84,415.305L497.901,425.431L508.294,438.933L513.809,446.195L514.87,448.65L514.445,453.457L505.961,463.583L498.961,468.186L489.416,470.334L486.659,469.925L482.841,468.493L481.356,470.948L480.295,474.732L478.174,473.914L476.689,472.789L477.538,479.54L478.598,482.813L477.114,487.313L472.447,491.2L472.023,494.473L462.054,503.167L448.054,504.19L440.63,508.486L437.237,511.964L434.691,519.635L435.752,531.5L431.722,540.501L431.085,545.104L423.661,550.934L420.48,556.355L418.146,561.879L416.025,564.333L413.48,576.608L410.086,584.074L409.238,586.631L408.389,588.882L405.844,593.28L404.147,596.246L402.874,598.292L394.178,617.419L387.39,626.113L382.299,625.09L378.694,628.466L378.269,630L376.572,629.182L372.118,626.011L362.997,619.465L354.089,612.919L344.968,606.475L335.847,599.928L326.938,593.382L317.817,586.938L308.697,580.392L299.788,573.846L294.485,570.061L292.152,567.811L290.243,563.311L289.394,562.185L286.849,560.753L284.092,560.447L283.243,559.628L283.243,557.48L284.304,554.31L287.697,548.377L287.91,544.797L287.273,540.808L286.213,534.466L285.364,533.034L279.425,529.659L266.911,522.601L254.184,515.646L241.669,508.588L229.155,501.633L216.64,494.576L203.913,487.62L191.399,480.563L178.884,473.607L166.369,466.55L153.855,459.492L141.128,452.537L128.613,445.479L116.099,438.524L103.584,431.466L91.07,424.511L78.343,417.453L73.676,414.794L69.434,412.646Z" fill="url(#kg)" stroke="rgba(111,208,242,.55)" stroke-width="1.2" stroke-linejoin="round"/><path d="M103.7,320.4 Q150,330 193.2,371.4 T243.9,422.5" fill="none" stroke="rgba(111,208,242,.45)" stroke-width="1.4" stroke-dasharray="3 6"/><circle class="mpr" cx="103.7" cy="320.4" r="7" stroke="currentColor" style="color:var(--g)"/><circle class="mk gg" cx="103.7" cy="320.4" r="4.5"/><text class="mpl" x="91.7" y="306.4" text-anchor="start">Bungoma</text><circle class="mpr" cx="193.2" cy="371.4" r="7" stroke="currentColor" style="color:var(--g)"/><circle class="mk gg" cx="193.2" cy="371.4" r="4.5"/><text class="mpl" x="179.2" y="357.4" text-anchor="end">Nakuru</text><circle class="mpr" cx="236.9" cy="429.7" r="7" stroke="currentColor" style="color:var(--o)"/><circle class="mk o" cx="236.9" cy="429.7" r="4.5"/><text class="mpl" x="250.9" y="459.7" text-anchor="start">Nairobi · head office</text><circle class="mpr" cx="243.9" cy="422.5" r="7" stroke="currentColor" style="color:var(--y)"/><circle class="mk yy" cx="243.9" cy="422.5" r="4.5"/><text class="mpl" x="257.9" y="410.5" text-anchor="start">Tatu City</text></svg>
-      </div>
-      <div class="s-card b b3 rv"><div class="num" data-count="54000" data-fmt="1">54,000</div><div class="lab">beneficiaries</div></div>
-      <div class="s-card b b4 rv d1">
-        <div class="ring" id="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="tr" cx="75" cy="75" r="65"/><circle class="fg" cx="75" cy="75" r="65"/></svg><div class="c">27</div></div>
-        <div><div class="num"><span data-count="27">27</span> counties</div><div class="lab" style="margin-top:12px">reached, of Kenya&rsquo;s 47</div></div>
-      </div>
+    <h2 class="s-h rv sec-h" id="impact-h">Reach that is measured in patients<em>.</em></h2>
+    <div class="stats">
+      <div class="st rv"><div class="num" data-count="377">377</div><div class="lab">health facilities supplied</div></div>
+      <div class="st rv d1"><div class="num" data-count="54000" data-fmt="1">54,000</div><div class="lab">beneficiaries</div></div>
+      <div class="st rv d2"><div class="num"><span data-count="27">27</span></div><div class="lab">counties reached, of Kenya&rsquo;s 47</div></div>
     </div>
-    <p class="src">Impact figures from hewatele.org. Map shows named sites only, not coverage.</p>
+    <p class="src rv">Figures from hewatele.org. Named sites: Nairobi head office, Tatu City, Nakuru and Bungoma.</p>
   </div>
 </section>
 
-<!-- 4 VOICES -->
+<!-- 4 VOICES + PARTNERS -->
 <section class="s-sec s-light" id="voices" aria-labelledby="voices-h">
   <div class="s-w">
     <div class="s-eye rv">Testimonials</div>
-    <h2 class="s-h rv" id="voices-h">In their <em>words</em>.</h2>
-    <div class="vo rv" id="vo">
-      <figure class="s-card vq" id="vq" style="margin:0" aria-live="polite"><blockquote id="vqt"></blockquote><footer id="vqf"></footer></figure>
-      <div class="vl" role="tablist" aria-label="Testimonials">
-        <button class="vb" role="tab" aria-selected="true" data-i="0"><b>Debora Rogo</b><span>General Manager, Sagam Community Hospital</span><i></i></button>
-        <button class="vb" role="tab" aria-selected="false" data-i="1"><b>Natalie Opido</b><span>Co-founder, Disciples of Mercy</span><i></i></button>
-        <button class="vb" role="tab" aria-selected="false" data-i="2"><b>Margaret Kenyatta</b><span>Former First Lady of Kenya</span><i></i></button>
-      </div>
+    <h2 class="s-h rv sec-h" id="voices-h">In their words<em>.</em></h2>
+    <figure class="q-main rv"><blockquote>&ldquo;We could not use oxygen properly before for power problems and delivery issues.&rdquo;</blockquote><figcaption><b>Debora Rogo</b>General Manager, Sagam Community Hospital</figcaption></figure>
+    <div class="q-row">
+      <figure class="q-sm rv"><blockquote>&ldquo;Oxygen is so quick. And it&rsquo;s so easy. We don&rsquo;t refer anybody now for such problems.&rdquo;</blockquote><figcaption><b>Natalie Opido</b>Co-founder, Disciples of Mercy</figcaption></figure>
+      <figure class="q-sm rv d1"><blockquote>&ldquo;This plant demonstrates what we can achieve with the right partnerships between the government and the private sector.&rdquo;</blockquote><figcaption><b>Margaret Kenyatta</b>Former First Lady of Kenya</figcaption></figure>
+    </div>
+    <div class="pt rv">
+      <h3>Partners listed on hewatele.org</h3>
+      <ul><li>CPHD</li><li>UBS Optimus Foundation</li><li>Ministry of Health</li><li>Grand Challenges Canada</li><li>Finnfund</li><li>SEFFDF</li><li>AMREF</li><li>Clinton Health</li><li>KEMSA</li><li>MedAccess</li><li>Unitaid</li><li>WHO</li><li>WHO Somalia</li><li>AfricInvest</li></ul>
     </div>
   </div>
 </section>
 
-<!-- 5 PARTNERS -->
-<section class="s-sec s-light grey" id="partners" aria-labelledby="partners-h" style="padding-bottom:110px">
-  <div class="s-w">
-    <div class="s-eye rv">Our trusted partners</div>
-    <h2 class="s-h rv" id="partners-h" style="max-width:760px">Working with health and development <em>institutions</em>.</h2>
-  </div>
-  <div class="pr">
-    <div class="pr-r rv"><div class="pr-t"><span class="chip">CPHD</span><span class="chip">UBS Optimus Foundation</span><span class="chip">Ministry of Health</span><span class="chip">Grand Challenges Canada</span><span class="chip">Finnfund</span><span class="chip">SEFFDF</span><span class="chip">AMREF</span><span class="chip" aria-hidden="true">CPHD</span><span class="chip" aria-hidden="true">UBS Optimus Foundation</span><span class="chip" aria-hidden="true">Ministry of Health</span><span class="chip" aria-hidden="true">Grand Challenges Canada</span><span class="chip" aria-hidden="true">Finnfund</span><span class="chip" aria-hidden="true">SEFFDF</span><span class="chip" aria-hidden="true">AMREF</span></div></div>
-    <div class="pr-r rv d1"><div class="pr-t"><span class="chip">Clinton Health</span><span class="chip">KEMSA</span><span class="chip">MedAccess</span><span class="chip">Unitaid</span><span class="chip">WHO</span><span class="chip">WHO Somalia</span><span class="chip">AfricInvest</span><span class="chip" aria-hidden="true">Clinton Health</span><span class="chip" aria-hidden="true">KEMSA</span><span class="chip" aria-hidden="true">MedAccess</span><span class="chip" aria-hidden="true">Unitaid</span><span class="chip" aria-hidden="true">WHO</span><span class="chip" aria-hidden="true">WHO Somalia</span><span class="chip" aria-hidden="true">AfricInvest</span></div></div>
-  </div>
-</section>
-
-<!-- 6 PLANT -->
+<!-- 5 PLANT -->
 <section class="s-sec" id="plant" aria-labelledby="plant-h">
   <div class="s-w pl">
-    <div class="s-card pl-v rv"><svg viewBox="40 150 530 440" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Illustration of an oxygen plant: storage tanks, a production hall and utilities"><defs><radialGradient id="pg" cx=".5" cy=".6" r=".4"><stop offset="0" stop-color="rgba(21,170,226,.35)"/><stop offset="1" stop-color="rgba(21,170,226,0)"/></radialGradient></defs><rect x="0" y="0" width="600" height="600" fill="url(#pg)"/><g transform="translate(0,30)"><polygon points="300.0,290.0 594.4,460.0 334.6,610.0 40.2,440.0" fill="rgba(21,170,226,.07)" stroke="rgba(111,208,242,.28)" stroke-width="1"/><polygon points="300.0,320.0 542.5,460.0 334.6,580.0 92.2,440.0" fill="rgba(255,255,255,.025)" stroke="rgba(255,255,255,.1)" stroke-width="1"/><polygon points="178.8,348.0 282.7,408.0 222.1,443.0 118.1,383.0" fill="#15324f" stroke="rgba(255,255,255,.14)" stroke-width="1"/><polygon points="118.1,445.0 222.1,505.0 222.1,443.0 118.1,383.0" fill="#0c1d31" stroke="rgba(255,255,255,.14)" stroke-width="1"/><polygon points="282.7,470.0 222.1,505.0 222.1,443.0 282.7,408.0" fill="#0f2742" stroke="rgba(255,255,255,.14)" stroke-width="1"/><polygon points="300.0,442.0 386.6,492.0 326.0,527.0 239.4,477.0" fill="#1a3b5c" stroke="rgba(255,255,255,.14)" stroke-width="1"/><polygon points="239.4,515.0 326.0,565.0 326.0,527.0 239.4,477.0" fill="#0c1d31" stroke="rgba(255,255,255,.14)" stroke-width="1"/><polygon points="386.6,530.0 326.0,565.0 326.0,527.0 386.6,492.0" fill="#0f2742" stroke="rgba(255,255,255,.14)" stroke-width="1"/><path d="M293.5,380.0v-100a23.8,13.6 0 0 1 47.6,0v100a23.8,13.6 0 0 1 -47.6,0z" fill="#1c5f84" stroke="rgba(255,255,255,.16)"/><ellipse cx="317.3" cy="280.0" rx="23.8" ry="13.6" fill="#7fd8f6" stroke="rgba(255,255,255,.22)"/><path d="M345.5,410.0v-100a23.8,13.6 0 0 1 47.6,0v100a23.8,13.6 0 0 1 -47.6,0z" fill="#1c5f84" stroke="rgba(255,255,255,.16)"/><ellipse cx="369.3" cy="310.0" rx="23.8" ry="13.6" fill="#7fd8f6" stroke="rgba(255,255,255,.22)"/><path d="M397.4,440.0v-100a23.8,13.6 0 0 1 47.6,0v100a23.8,13.6 0 0 1 -47.6,0z" fill="#1c5f84" stroke="rgba(255,255,255,.16)"/><ellipse cx="421.2" cy="340.0" rx="23.8" ry="13.6" fill="#7fd8f6" stroke="rgba(255,255,255,.22)"/><path d="M421.2,480.0v-70a17.3,9.9 0 0 1 34.6,0v70a17.3,9.9 0 0 1 -34.6,0z" fill="#1c5f84" stroke="rgba(255,255,255,.16)"/><ellipse cx="438.6" cy="410.0" rx="17.3" ry="9.9" fill="#7fd8f6" stroke="rgba(255,255,255,.22)"/><polygon points="178.8,334.0 208.2,351.0 192.6,360.0 163.2,343.0" fill="#A03890" stroke="rgba(255,255,255,.14)" stroke-width="1"/><polygon points="163.2,365.0 192.6,382.0 192.6,360.0 163.2,343.0" fill="#6d2561" stroke="rgba(255,255,255,.14)" stroke-width="1"/><polygon points="208.2,373.0 192.6,382.0 192.6,360.0 208.2,351.0" fill="#832d75" stroke="rgba(255,255,255,.14)" stroke-width="1"/><path d="M317.3,380.0 L222.1,405.0 L187.4,425.0" fill="none" stroke="#6FD0F2" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/><path d="M421.2,440.0 L326.0,465.0" fill="none" stroke="#6FD0F2" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/></g></svg><span class="tag">Illustration &middot; not a photograph</span></div>
     <div>
       <div class="s-eye rv">The Tatu City plant</div>
-      <h2 class="s-h rv" id="plant-h">Liquid oxygen, produced in <em>Kenya</em>.</h2>
+      <h2 class="s-h rv" id="plant-h">Liquid oxygen, produced in Kenya<em>.</em></h2>
       <p class="s-lead rv">Hewatele&rsquo;s liquid medical oxygen plant at Tatu Industrial Park, in the Tatu City Special Economic Zone.</p>
-      <ul class="tl rv">
-        <li><b>August 2024</b><span>Groundbreaking took place.</span></li>
-        <li><b>Planned capacity</b><span>20 tonnes a day.</span></li>
-      </ul>
       <div class="rv" style="margin-top:34px"><a class="s-btn" href="#contact" data-need="Liquid oxygen or nitrogen">Ask about bulk supply &rarr;</a></div>
+    </div>
+    <div class="pl-f">
+      <div class="rv"><b>August 2024</b><span>Groundbreaking took place</span></div>
+      <div class="rv d1"><b>20 tonnes a day</b><span>Planned capacity</span></div>
     </div>
   </div>
 </section>
 
-<!-- 7 CONTACT -->
+<!-- 6 CONTACT -->
 <section class="s-sec" id="contact" aria-labelledby="contact-h">
   <div class="s-w ct">
     <div class="ct-l">
@@ -667,7 +574,7 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
       <small>Main line</small><a class="big" href="tel:+254716120120">+254 716 120 120</a>
       <small>Email</small><a class="big" href="mailto:info@hewatele.org">info@hewatele.org</a>
     </div>
-    <form class="s-card fm rq rv d1" id="rq" novalidate>
+    <form class="fm rq rv d1" id="rq" novalidate>
       <div class="r2"><div><label for="c1">Your name</label><input id="c1" name="Name" type="text" autocomplete="name"></div><div><label for="c2">Organisation or facility</label><input id="c2" name="Organisation or facility" type="text" autocomplete="organization"></div></div>
       <div class="r2"><div><label for="c3">Phone or email</label><input id="c3" name="Phone or email" type="text"></div><div><label for="c4">Town or county</label><input id="c4" name="Town or county" type="text"></div></div>
       <div><label for="c5">What do you need?</label><select id="c5" name="Need"><option>Medical oxygen</option><option>Liquid oxygen or nitrogen</option><option>Medical gas piping</option><option>PSA plant</option><option>Something else</option></select></div>
@@ -694,10 +601,8 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
 (function(){
   var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
-  /* reveal */
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
   $$('.rv').forEach(function(n){io?io.observe(n):n.classList.add('in')});
-  /* word-by-word mandate */
   var m=$('.mand'),words=[];
   if(m){var src=m.getAttribute('data-words'),hl=false,out='';
     src.split(' ').forEach(function(w){var s=w.charAt(0)==='*',e=w.charAt(w.length-1)==='*';if(s){hl=true;w=w.slice(1)}if(e){w=w.slice(0,-1)}
@@ -706,41 +611,12 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
     var upd=function(){var r=m.getBoundingClientRect(),vh=innerHeight,p=(vh*.85-r.top)/(r.height+vh*.35);p=Math.max(0,Math.min(1,p));
       var n=Math.round(p*words.length*1.05);words.forEach(function(w,i){w.classList.toggle('on',i<n)})};
     if(RM){words.forEach(function(w){w.classList.add('on')})}else{addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}}
-  /* pipeline */
-  var steps=[
-   ['Produce','Hewatele’s own plants produce oxygen for health facilities, including those at Nakuru and Bungoma.'],
-   ['Deliver','Liquid oxygen and nitrogen travel in portable bulk ISO tanks and custom-built rigid cryogenic tankers, delivered directly to hospitals and manufacturing facilities.'],
-   ['Store','Supply is designed to work with on-site bulk static cryogenic tanks of 1 to 30 tons.'],
-   ['Distribute','A network of pipes, valves and outlets safely delivers oxygen, nitrous oxide, medical air and vacuum to points across a healthcare facility.'],
-   ['Patient','The aim of the whole chain: oxygen available, affordably, to every patient who needs it.']];
-  var pn=$$('.p-n');
-  function pick(i){pn.forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});$('#pn').textContent='0'+(i+1);$('#pt').textContent=steps[i][0];$('#pp').textContent=steps[i][1]}
-  pn.forEach(function(b,i){b.addEventListener('click',function(){pick(i)});b.addEventListener('mouseenter',function(){pick(i)});b.addEventListener('focus',function(){pick(i)})});
-  pick(0);
-  /* count-up */
   var cn=$$('[data-count]');
   function fmt(n,f){return f?n.toLocaleString('en-US'):String(n)}
   var cio='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,to=+el.getAttribute('data-count'),f=el.getAttribute('data-fmt');
-      if(RM){el.textContent=fmt(to,f);return}var t0=null,d=1600;(function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=fmt(v,f);if(p<1)requestAnimationFrame(st)})(performance.now())})},{threshold:.4}):null;
+      if(RM){el.textContent=fmt(to,f);return}var t0=null,d=1400;(function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=fmt(v,f);if(p<1)requestAnimationFrame(st)})(performance.now())})},{threshold:.4}):null;
   cn.forEach(function(el){if(cio){el.textContent=fmt(0,el.getAttribute('data-fmt'));cio.observe(el)}});
-  var ring=$('#ring');if(ring&&io){var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ring.classList.add('in');rio.disconnect()}})},{threshold:.5});rio.observe(ring)}else if(ring){ring.classList.add('in')}
-  /* voices */
-  var Q=[['We could not use oxygen properly before for power problems and delivery issues.','Debora Rogo','General Manager, Sagam Community Hospital'],
-   ['Oxygen is so quick. And it’s so easy. We don’t refer anybody now for such problems.','Natalie Opido','Co-founder, Disciples of Mercy'],
-   ['This plant demonstrates what we can achieve with the right partnerships between the government and the private sector.','Margaret Kenyatta','Former First Lady of Kenya']];
-  var vb=$$('.vb'),vq=$('#vq'),cur=0,timer=null,vo=$('#vo');
-  function show(i,user){cur=i;vq.classList.add('sw');setTimeout(function(){$('#vqt').textContent=Q[i][0];$('#vqf').innerHTML='<b></b><span></span>';$('#vqf b').textContent=Q[i][1];$('#vqf span').textContent=Q[i][2];vq.classList.remove('sw')},RM?0:250);
-    vb.forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false');var bar=b.querySelector('i');bar.style.animation='none';void bar.offsetWidth;bar.style.animation=''});
-    if(user)stop();}
-  function start(){if(RM||timer)return;timer=setInterval(function(){show((cur+1)%3)},7000)}
-  function stop(){clearInterval(timer);timer=null}
-  $('#vqt').textContent=Q[0][0];$('#vqf').innerHTML='<b>'+Q[0][1]+'</b><span>'+Q[0][2]+'</span>';
-  vb.forEach(function(b,i){b.addEventListener('click',function(){show(i,true)})});
-  if(vo){vo.addEventListener('mouseenter',function(){stop();vo.classList.add('paused')});vo.addEventListener('mouseleave',function(){vo.classList.remove('paused');start()});
-    if('IntersectionObserver' in window){new IntersectionObserver(function(es){es[0].isIntersecting?start():stop()},{threshold:.3}).observe(vo)}else start();}
-  /* ask-about links preselect the need */
   $$('[data-need]').forEach(function(a){a.addEventListener('click',function(){var s=$('#c5');if(s)s.value=a.getAttribute('data-need')})});
-  /* form -> mailto */
   var f=$('#rq');if(f)f.addEventListener('submit',function(e){e.preventDefault();var l=[];[].forEach.call(f.elements,function(el){if(el.name&&el.value.trim())l.push(el.name+': '+el.value.trim())});
     location.href='mailto:info@hewatele.org?subject='+encodeURIComponent('Supply request')+'&body='+encodeURIComponent(l.join('\n'))});
 })();

@@ -81,7 +81,8 @@ pl.append('<path d="M%.1f,%.1f L%.1f,%.1f" fill="none" stroke="#6FD0F2" stroke-w
 plant=('<svg viewBox="40 150 530 440" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Illustration of an oxygen plant: storage tanks, a production hall and utilities"><defs><radialGradient id="pg" cx=".5" cy=".6" r=".4"><stop offset="0" stop-color="rgba(21,170,226,.35)"/><stop offset="1" stop-color="rgba(21,170,226,0)"/></radialGradient></defs>'
        '<rect x="0" y="0" width="600" height="600" fill="url(#pg)"/><g transform="translate(0,30)">'+''.join(pl)+'</g></svg>')
 
-sections=tpl.replace('{{MAP}}',mapsvg).replace('{{CHIPS_A}}',A).replace('{{CHIPS_B}}',B).replace('{{PLANT}}',plant)
+PL=''.join(f'<li>{n}</li>' for n in names)
+sections=tpl.replace('{{PARTNERS}}',PL).replace('{{MAP}}',mapsvg).replace('{{CHIPS_A}}',A).replace('{{CHIPS_B}}',B).replace('{{PLANT}}',plant)
 
 HEAD='''<!doctype html>
 <html lang="en">
