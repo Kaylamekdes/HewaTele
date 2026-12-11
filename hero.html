@@ -164,16 +164,10 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
 
 @media (max-width:1180px){.wrap{padding:0 32px}header.hd{grid-template-columns:1fr auto}nav.main{display:none}.center{padding-top:40px}}
 @media (max-width:900px){
-  .dash{grid-template-columns:1fr;grid-template-rows:auto;height:auto}
-  .rail{display:none}
-  .main{grid-template-rows:auto auto}
-  .body{grid-template-columns:1fr;grid-template-rows:auto auto}
-  .main{grid-template-rows:auto auto}
-  .mp{order:0;height:520px;border-bottom:1px solid var(--bd)}
-  .pan{order:1;border-right:0;overflow:visible}
-  .tp{overflow:visible}
-  .tb .k,.tb .sg{display:none}
-  .co,.cn{display:none}
+  /* keep the desktop dashboard intact; show it cropped by the screen edge and fading out */
+  .bezel{max-width:none;margin:0 -32px 0 24px;height:640px;overflow:hidden;border-radius:30px 0 0 30px;border-right:0;padding:10px 0 0 10px;
+    -webkit-mask-image:linear-gradient(180deg,#000 58%,transparent 97%);mask-image:linear-gradient(180deg,#000 58%,transparent 97%)}
+  .dash{width:1120px;max-width:none;flex:none;border-radius:22px 0 0 22px}
 }
 @media (max-width:640px){
   .wrap{padding:0 18px}
@@ -181,17 +175,8 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
   .center{padding-top:28px}.center h1{font-size:38px}.lead{font-size:17px}
   .ctas .btn.p{width:100%}
   .partners{margin:44px auto 40px}.partners ul{gap:10px 26px;padding:0 20px}.partners li{font-size:16px}
-  .bezel{padding:6px;border-radius:24px;margin-bottom:56px}.dash{border-radius:19px}
+  .bezel{margin:0 -18px 0 14px;height:540px;padding:6px 0 0 6px;border-radius:24px 0 0 24px}.dash{border-radius:18px 0 0 18px}
   .glow{top:520px;width:1000px;height:700px}
-  .top{flex-wrap:wrap;padding:10px 14px;gap:8px;height:auto}
-  .top .ti,.top .usr{display:none}
-  .top h2{font-size:16px}.top .sp{flex:1}
-  .mp{height:460px}
-  .mt{top:62px}
-  .acts{left:12px;right:12px;align-items:stretch}
-  .fab,.fab2{justify-content:center}
-  .ib{display:none}
-  .pop{left:12px;right:12px;width:auto;bottom:128px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.pls{display:none}}
 </style>
