@@ -6,7 +6,9 @@ Design concept for hewatele.org by TheCompany.design.
 - `v2/` bolder concept, built around breath: desktop (1440) and mobile (390)
 
 ## Important
-These are design-canvas files (`*.dc.html` plus `canvas.json`). They need the Claude Design canvas runtime and will not run as a standalone website. Convert to plain HTML/CSS/JS if a runnable site is needed.
+`index.html` at the repo root is a static, responsive build of v2 (no build step; deploys as-is on Vercel). It switches between the desktop and mobile layouts at 900px.
+
+`v1/` and `v2/` hold the original design-canvas source files (`*.dc.html` plus `canvas.json`). They need the Claude Design canvas runtime and will not run as a website.
 
 ## To confirm before use
 - Meaning of "Hewatele" (abundant air) comes from press, not the Hewatele site.
