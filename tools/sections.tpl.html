@@ -106,15 +106,18 @@
 #partners{padding:130px 0 140px}
 .pn-h{display:grid;grid-template-columns:1.5fr .7fr;gap:56px;align-items:end}.pn-h .s-h{max-width:none}
 .pn-h .s-lead{margin:0;justify-self:end;font-size:16px}
-.pn{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--bd2);border-left:1px solid var(--bd2)}
-.pn li{position:relative;min-height:168px;padding:22px 22px 20px;border-right:1px solid var(--bd2);border-bottom:1px solid var(--bd2);display:flex;flex-direction:column;justify-content:space-between;background:transparent;transition:background .3s}
-.pn li:hover{background:#fff}
-.pn li small{font-size:12px;letter-spacing:.14em;color:var(--dim)}
-.pn li b{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(21px,1.9vw,26px);line-height:1.15;color:#17102A}
-.pn li.cta{background:#17102A}.pn li.cta:hover{background:#2a1d4a}
-.pn li.cta small{color:#C9BEE6}.pn li.cta a{color:#fff;font-family:Newsreader,Georgia,serif;font-size:clamp(21px,1.9vw,26px);line-height:1.15;display:flex;flex-direction:column;justify-content:space-between;height:100%;min-height:104px}
-.pn li.cta a span{font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:#6FD0F2}
-.pn li.cta a span::after{content:" \2192"}
+.pm{margin:72px calc(50% - 50vw) 0;display:grid;gap:18px}
+.pm-r{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.pm-t{display:flex;width:max-content;animation:pmq 60s linear infinite}
+.pm-r.b .pm-t{animation-direction:reverse;animation-duration:72s}
+.pm-r:hover .pm-t{animation-play-state:paused}
+.pm-t span{display:inline-flex;align-items:center;white-space:nowrap;font-family:Newsreader,Georgia,serif;font-size:clamp(34px,4.6vw,64px);line-height:1.2;letter-spacing:-.015em;color:#17102A;padding:6px 0}
+.pm-t span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--pu);margin:0 44px;opacity:.55}
+.pm-r.b .pm-t span{color:rgba(23,16,42,.42)}
+@keyframes pmq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.pm-c{margin-top:56px}
+.pm-c a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15.5px;color:#17102A;border-bottom:1px solid var(--bd2)}
+.pm-c a::after{content:"\2192";transition:transform .25s}.pm-c a:hover::after{transform:translateX(5px)}
 
 /* plant */
 #plant{padding:140px 0;border-top:1px solid var(--bd)}
@@ -162,7 +165,7 @@
   .stats{grid-template-columns:1fr;gap:34px;margin-top:56px}
   .q-main{margin-top:56px}.q-row{margin-top:56px}
   .pl-f{margin-top:4px}
-  .pn-h{grid-template-columns:1fr;gap:20px}.pn-h .s-lead{justify-self:start}.pn{grid-template-columns:repeat(2,1fr);margin-top:48px}.pn li{min-height:120px;padding:18px 16px}
+  .pn-h{grid-template-columns:1fr;gap:20px}.pn-h .s-lead{justify-self:start}.pm{margin-top:48px}.pm-t span::after{margin:0 28px}
   .ft-g{grid-template-columns:1fr;gap:34px}
 }
 @media (max-width:560px){
@@ -170,6 +173,7 @@
   .ct-l a.big{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){
+  .pm-t{animation:none!important;flex-wrap:wrap;width:auto;gap:4px 0}.pm-t [aria-hidden]{display:none}.pm-r{-webkit-mask-image:none;mask-image:none}
   .js .rv{opacity:1;transform:none;transition:none}
   .mand .w{color:#fff!important}.mand .w.hl{color:var(--cyl)!important}
   .s-light .mand .w{color:#17102A!important}.s-light .mand .w.hl{color:var(--pu)!important}
@@ -254,7 +258,8 @@
       <div><div class="s-eye rv">Our partners</div><h2 class="s-h rv" id="partners-h">Working with health and development institutions<em>.</em></h2></div>
       <p class="s-lead rv">The organisations Hewatele lists as partners on its website.</p>
     </div>
-    <ul class="pn rv">{{PARTNERS}}<li class="cta"><small>YOUR FACILITY</small><a href="#contact" data-need="Something else">Talk to the team<span>Get in touch</span></a></li></ul>
+    <div class="pm rv"><div class="pm-r"><div class="pm-t">{{PM_A}}</div></div><div class="pm-r b"><div class="pm-t">{{PM_B}}</div></div></div>
+    <p class="pm-c rv"><a href="#contact" data-need="Something else">Talk to the team</a></p>
   </div>
 </section>
 

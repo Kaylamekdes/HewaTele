@@ -82,7 +82,9 @@ plant=('<svg viewBox="40 150 530 440" preserveAspectRatio="xMidYMid meet" role="
        '<rect x="0" y="0" width="600" height="600" fill="url(#pg)"/><g transform="translate(0,30)">'+''.join(pl)+'</g></svg>')
 
 PL=''.join(f'<li><small>{i+1:02d}</small><b>{n}</b></li>' for i,n in enumerate(names))
-sections=tpl.replace('{{PARTNERS}}',PL).replace('{{MAP}}',mapsvg).replace('{{CHIPS_A}}',A).replace('{{CHIPS_B}}',B).replace('{{PLANT}}',plant)
+def pm(lst):
+    h=''.join(f'<span>{n}</span>' for n in lst); return h+h.replace('<span>','<span aria-hidden="true">')
+sections=tpl.replace('{{PM_A}}',pm(names[:7])).replace('{{PM_B}}',pm(names[7:])).replace('{{PARTNERS}}',PL).replace('{{MAP}}',mapsvg).replace('{{CHIPS_A}}',A).replace('{{CHIPS_B}}',B).replace('{{PLANT}}',plant)
 
 HEAD='''<!doctype html>
 <html lang="en">
