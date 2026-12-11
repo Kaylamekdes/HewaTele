@@ -176,7 +176,11 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
   /* keep the desktop dashboard intact; show it cropped by the screen edge and fading out */
   .bezel{max-width:none;margin:0 -32px 0 24px;height:640px;overflow:hidden;border-radius:30px 0 0 30px;border-right:0;padding:10px 0 0 10px;
     -webkit-mask-image:linear-gradient(180deg,#000 58%,transparent 97%);mask-image:linear-gradient(180deg,#000 58%,transparent 97%)}
-  .dash{width:1120px;max-width:none;flex:none;border-radius:22px 0 0 22px}
+  .dash{width:calc(100vw - 66px);max-width:none;flex:none;border-radius:22px 0 0 22px}
+  /* the map is off-screen in this view: drop it and let the cards column take the full width */
+  .mp{display:none}.main,.body{grid-template-columns:minmax(0,1fr)}.pan{border-right:0}
+  .top .ti,.top .usr{display:none}
+  .top{padding:0 14px;gap:10px}.top h2{font-size:16px}.smpchip{font-size:0;padding:5px 10px;gap:0}.smpchip::after{content:"SAMPLE DATA";font-size:10px;letter-spacing:.06em;margin-left:7px}
   /* callout cards would be sliced by the panel edge / screen edge in the cropped view */
   .co,.cn,.ib{display:none}
   .mp .lab{display:block}
@@ -187,7 +191,7 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
   .center{padding-top:28px}.center h1{font-size:38px}.lead{font-size:17px}
   .ctas .btn.p{width:100%}
   .partners{margin:44px auto 40px}.partners ul{gap:10px 26px;padding:0 20px}.partners li{font-size:16px}
-  .bezel{margin:0 -18px 0 14px;height:540px;padding:6px 0 0 6px;border-radius:24px 0 0 24px}.dash{border-radius:18px 0 0 18px}
+  .bezel{margin:0 -18px 0 14px;height:540px;padding:6px 0 0 6px;border-radius:24px 0 0 24px}.dash{border-radius:18px 0 0 18px;width:calc(100vw - 38px)}
   .glow{top:520px;width:1000px;height:700px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pls{display:none}}
