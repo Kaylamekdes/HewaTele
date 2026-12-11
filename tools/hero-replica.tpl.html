@@ -29,10 +29,11 @@ nav.main a:hover{color:#fff;background:rgba(255,255,255,.05)}
 .pill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#fff;color:#0A1424;font-size:14.5px;font-weight:600;transition:transform .2s,box-shadow .2s}
 .pill:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px rgba(111,208,242,.8)}
 .center{position:relative;text-align:center;padding:28px 0 0}
-.eyebrow{display:inline-flex;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyl)}
-h1{margin:14px auto 16px;max-width:960px;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(38px,4.6vw,64px);line-height:1.05;letter-spacing:-.018em}
-h1 em{font-style:normal;color:var(--cyl)}
-.lead{margin:0 auto 24px;max-width:560px;font-size:17.5px;line-height:1.6;color:var(--mut)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--cyl);padding:9px 18px;border:1px solid rgba(111,208,242,.28);border-radius:999px;background:rgba(21,170,226,.08);backdrop-filter:blur(6px)}
+.eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--cyl)}
+h1{margin:26px auto 22px;max-width:1120px;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(38px,4.7vw,68px);line-height:1.02;letter-spacing:-.028em;text-wrap:balance;color:#fff}
+h1 em{display:block;font-style:italic;font-weight:400;letter-spacing:-.022em;background:linear-gradient(100deg,#D8F3FF 0%,#6FD0F2 48%,#C98BDD 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.lead{margin:0 auto 32px;max-width:560px;font-size:19px;line-height:1.62;letter-spacing:-.003em;color:#B9C7DB;text-wrap:pretty}
 .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:10px;font-size:15.5px;font-weight:600;transition:transform .2s,background .2s;cursor:pointer}
 .btn.p{background:#fff;color:#0A1424;border:1px solid #fff;box-shadow:0 0 0 6px rgba(255,255,255,.12),0 10px 40px -10px rgba(111,208,242,.7)}
@@ -41,9 +42,10 @@ h1 em{font-style:normal;color:var(--cyl)}
 .note.after{margin:28px auto 80px}
 .note{margin:26px auto 0;max-width:560px;font-size:13px;line-height:1.55;color:#9FB2CB}
 .partners{position:relative;margin:30px auto 28px;display:flex;flex-direction:column;align-items:center;gap:16px}
-.partners small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(214,230,246,.55)}
+.partners small{font-size:11.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:rgba(214,230,246,.5)}
 .partners ul{list-style:none;margin:0;padding:0 56px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 44px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.partners li{font-size:19px;font-weight:600;letter-spacing:-.01em;color:rgba(235,245,255,.62);white-space:nowrap}
+.partners li{font-size:18px;font-weight:500;letter-spacing:-.01em;color:rgba(232,242,255,.68);white-space:nowrap}
+.partners li+li{position:relative}.partners li+li::before{content:'';position:absolute;left:-23px;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:rgba(111,208,242,.55)}
 .bezel{position:relative;max-width:1200px;margin:0 auto 0;padding:10px;border-radius:34px;border:1px solid rgba(255,255,255,.26);background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));box-shadow:0 70px 140px -50px rgba(0,0,0,.8)}
 
 /* ===== dashboard ===== */
@@ -181,6 +183,7 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
   .tools .tel{display:none}.pill{min-height:40px;padding:0 14px;font-size:14px}
   .center{padding-top:28px}.center h1{font-size:38px}.lead{font-size:17px}
   .ctas .btn.p{width:100%}
+  .partners li+li::before{display:none}
   .partners{margin:44px auto 40px}.partners ul{gap:10px 26px;padding:0 20px}.partners li{font-size:16px}
   .bezel{margin:0 -18px 0 14px;height:540px;padding:6px 0 0 6px;border-radius:24px 0 0 24px}.dash{border-radius:18px 0 0 18px;width:calc(100vw - 38px)}
   .glow{top:520px;width:1000px;height:700px}
