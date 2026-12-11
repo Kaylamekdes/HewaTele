@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hewatele: hero concept, supply access</title>
+<meta name="description" content="Concept for a proposed Hewatele homepage hero by TheCompany.design. A design proposal with sample data, not a live system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05090F;--cy:#15AAE2;--cyl:#6FD0F2;--pu:#A03890;--mut:#A6B2C5;--dim:#76849A;--line2:rgba(255,255,255,.15);
+--g:#4BE38B;--o:#F0824A;--y:#F2B63D;--r:#F06A6A;--cream:#F8D9AE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#F4F6FA;font-family:Inter,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--cyl);outline-offset:2px;border-radius:8px}
+.hero{position:relative;overflow:hidden;background:var(--bg)}
+.glow{position:absolute;left:50%;top:250px;width:2000px;height:1150px;transform:translateX(-50%);pointer-events:none;background:radial-gradient(closest-side,rgba(90,185,250,.95),rgba(40,140,235,.65) 28%,rgba(20,90,190,.30) 55%,rgba(10,50,130,.10) 78%,transparent 100%);filter:blur(4px)}
+.wrap{position:relative;max-width:1480px;margin:0 auto;padding:0 48px}
+header.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;min-height:84px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Newsreader,Georgia,serif;font-size:28px}
+.brand i{width:12px;height:12px;border-radius:6px;background:var(--pu);display:block}
+nav.main{display:flex;gap:4px}
+nav.main a{font-size:15px;color:var(--mut);padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:8px;transition:color .2s,background .2s}
+nav.main a:hover{color:#fff;background:rgba(255,255,255,.05)}
+.tools{display:flex;align-items:center;gap:18px;justify-content:flex-end}
+.tel{font-size:15px;color:var(--mut);min-height:44px;display:flex;align-items:center}.tel:hover{color:#fff}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#fff;color:#0A1424;font-size:14.5px;font-weight:600;transition:transform .2s,box-shadow .2s}
+.pill:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px rgba(111,208,242,.8)}
+.center{position:relative;text-align:center;padding:64px 0 0}
+.eyebrow{display:inline-flex;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyl)}
+h1{margin:22px auto;max-width:960px;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1.04;letter-spacing:-.018em}
+h1 em{font-style:normal;color:var(--cyl)}
+.lead{margin:0 auto 34px;max-width:580px;font-size:19px;line-height:1.6;color:var(--mut)}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 22px;border-radius:10px;font-size:15.5px;font-weight:600;transition:transform .2s,background .2s;cursor:pointer}
+.btn.p{background:#fff;color:#0A1424;border:1px solid #fff;box-shadow:0 0 0 6px rgba(255,255,255,.12),0 10px 40px -10px rgba(111,208,242,.7)}
+.btn.p:hover{background:#EAF6FD;transform:translateY(-1px)}
+.btn.s{color:#D7E6F5;padding:0 12px}.btn.s::after{content:"\2192";margin-left:10px}.btn.s:hover{color:#fff}
+.note{margin:26px auto 0;max-width:560px;font-size:13px;line-height:1.55;color:#9FB2CB}
+.partners{position:relative;margin:64px auto 56px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.partners small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(214,230,246,.55)}
+.partners ul{list-style:none;margin:0;padding:0 56px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 44px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.partners li{font-size:19px;font-weight:600;letter-spacing:-.01em;color:rgba(235,245,255,.62);white-space:nowrap}
+.bezel{position:relative;max-width:1200px;margin:0 auto 96px;padding:10px;border-radius:34px;border:1px solid rgba(255,255,255,.26);background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));box-shadow:0 70px 140px -50px rgba(0,0,0,.8)}
+
+/* ===== dashboard ===== */
+.dash{--bd:#1d1d1f;position:relative;display:grid;grid-template-columns:62px minmax(0,1fr);height:830px;grid-template-rows:minmax(0,1fr);background:#0b0b0c;border-radius:26px;overflow:hidden;color:#fff;font-size:14px;animation:rise .9s cubic-bezier(.2,.7,.2,1) both .1s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.rail{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 0;background:#080809;border-right:1px solid var(--bd)}
+.logo{width:34px;height:34px;border-radius:50%;background:linear-gradient(90deg,var(--cream) 50%,#18181a 50%);border:2px solid var(--cream);margin-bottom:4px}
+.rb{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:#7c7c82;background:transparent}
+.rb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rb.sq{background:#161618;border:1px solid var(--bd);color:#c9c9ce}
+.rb.on{background:#17171a;color:#fff;box-shadow:0 0 0 1px #26262a inset}
+.rb.dot{position:relative}.rb.dot::after{content:"";position:absolute;top:7px;right:8px;width:6px;height:6px;border-radius:50%;background:#F05A4A}
+.hr{width:26px;height:1px;background:var(--bd)}
+.rail .sp{flex:1}
+.main{display:grid;grid-template-rows:56px minmax(0,1fr);min-width:0;min-height:0}
+.top{display:flex;align-items:center;gap:14px;padding:0 20px;border-bottom:1px solid var(--bd);background:#0a0a0b}
+.top h2{margin:0;font-size:18px;font-weight:500;letter-spacing:-.005em;white-space:nowrap}
+.top .sp{flex:1}
+.smpchip{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--cream);border:1px solid rgba(248,217,174,.4);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.smpchip::before{content:"";width:6px;height:6px;border-radius:50%;border:1.5px solid var(--cream)}
+.ti{width:34px;height:34px;display:grid;place-items:center;color:#bdbdc2;position:relative}
+.ti svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ti.dot::after{content:"";position:absolute;top:5px;right:6px;width:7px;height:7px;border-radius:50%;background:#F05A4A}
+.usr{display:flex;align-items:center;gap:10px;border:1px solid var(--bd);border-radius:999px;padding:4px 5px 4px 12px;color:#bdbdc2}
+.usr .av{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#a05a3a,#5b3a2a);display:grid;place-items:center;font-size:13px;font-weight:600;color:#fff}
+.body{display:grid;grid-template-columns:292px minmax(0,1fr);grid-template-rows:minmax(0,1fr);min-height:0}
+.pan{display:flex;flex-direction:column;gap:10px;padding:12px;border-right:1px solid var(--bd);overflow:hidden;min-height:0;background:#0b0b0c}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#050506;border:1px solid var(--bd);border-radius:12px;padding:4px}
+.tabs button{background:none;border:0;color:#8d8d93;font:inherit;font-size:14px;min-height:36px;border-radius:9px;cursor:pointer}
+.tabs button:hover{color:#fff}
+.tabs button[aria-selected=true]{background:#1b1b1e;color:#fff}
+.tp{display:flex;flex-direction:column;gap:10px;min-height:0;overflow:hidden;flex:1}.tp[hidden]{display:none}
+.fl{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--bd);border-radius:12px;padding:0 12px;min-height:44px;color:#ddd;background:#0d0d0e}
+.fl span{display:flex;align-items:center;gap:8px}
+.fl b{font-weight:400;font-size:12px;background:#1b1b1e;border-radius:6px;padding:1px 7px;color:#bbb}
+.fl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.cd{background:#101011;border:1px solid var(--bd);border-radius:14px;padding:12px 14px}
+.cd h3{margin:0 0 6px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14.5px;font-weight:500}
+.smp{font-style:normal;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--cream);border:1px solid rgba(248,217,174,.35);border-radius:999px;padding:2px 8px;font-weight:400}
+.chart{display:block;width:100%;height:auto}
+.ax text{font-size:9.5px;fill:#7d7d83}
+.tp text.tp{font-size:10px;fill:#fff}
+.lg{display:flex;justify-content:center;gap:16px;font-size:12px;color:#9a9aa0;margin-top:2px}
+.lg i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.gauge{display:block;width:100%;height:auto}
+.gv{font-size:26px;font-weight:300;fill:#fff}.gs{font-size:11px;fill:#8f8f95}
+.gl{display:flex;justify-content:center;gap:14px;font-size:11.5px;color:#9a9aa0}
+.gl i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+.rgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.rg3 small{display:block;font-size:12px;color:#9a9aa0;margin-bottom:4px}
+.rg3 svg{width:62px;height:62px}.rg3 text{font-size:15px;fill:#fff}.rg3 .pc{font-size:9px;fill:#9a9aa0}
+.dl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.dl span{background:#161618;border-radius:8px;padding:6px 4px;font-size:11px;text-align:center;color:#ddd;border:1px solid #1d1d1f}
+.dl .u{color:var(--g)}.dl .d{color:var(--r)}
+.is{display:flex;align-items:center;gap:10px;background:#0d0d0e;border:1px solid var(--bd);border-radius:12px;padding:10px;position:relative}
+.is .th{width:40px;height:44px;border-radius:9px;background:#1b1b1e;display:grid;place-items:center;flex:0 0 40px}
+.is b{display:block;font-weight:500;font-size:13.5px}.is span{font-size:12px;color:#8f8f95}
+.is i{position:absolute;top:9px;right:10px;width:7px;height:7px;border-radius:2px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;text-align:left;color:#fff;font:inherit;background:#101011;border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
+.row b{font-weight:500}.row span{font-size:12.5px;color:#9a9aa0}
+.rc a{display:flex;align-items:center;min-height:42px;font-weight:500}.rc a:hover{color:var(--cream)}
+.rc p,.fn{margin:0 0 6px;font-size:13px;line-height:1.5;color:#9a9aa0}
+
+.mp{position:relative;min-width:0;min-height:0;background:#0a0a0b;overflow:hidden}
+.tb{position:absolute;z-index:3;top:0;left:0;right:0;height:50px;display:flex;align-items:center;border-bottom:1px solid var(--bd);background:rgba(10,10,11,.92)}
+.tb .sr{flex:1;display:flex;align-items:center;gap:10px;padding:0 16px;color:#ccc;min-width:0}
+.tb .sr svg{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:#aaa;stroke-width:1.7;stroke-linecap:round}
+.tb input{flex:1;min-width:0;background:none;border:0;color:#e8e8ea;font:inherit;outline:none}
+.tb input::placeholder{color:#cfcfd3}
+.tb .k{color:#77777d;font-size:13px;white-space:nowrap;padding-right:14px}
+.tb .sg{display:flex;align-items:center;gap:8px;border-left:1px solid var(--bd);padding:0 18px;height:100%;color:#ddd;white-space:nowrap}
+.tb .sg b{font-weight:400;font-size:12px;background:#1b1b1e;border-radius:6px;padding:1px 7px;color:#aaa}
+.tb .ca{color:var(--y)}
+.tb svg.i2{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.mt{position:absolute;z-index:3;top:64px;left:14px;display:flex;background:#101011;border:1px solid var(--bd);border-radius:10px;padding:3px}
+.mt button{background:none;border:0;color:#8d8d93;font:inherit;font-size:13.5px;padding:8px 14px;border-radius:7px;cursor:pointer}
+.mt button[aria-pressed=true]{background:#1f1f22;color:#fff}
+.zc{position:absolute;z-index:3;top:64px;right:14px;display:flex;flex-direction:column;gap:8px}
+.zc .g{display:flex;flex-direction:column;background:#101011;border:1px solid var(--bd);border-radius:10px;overflow:hidden}
+.zc button{width:40px;height:40px;background:none;border:0;color:#e5e5e8;cursor:pointer;display:grid;place-items:center}
+.zc button+button{border-top:1px solid var(--bd)}.zc button:hover{background:#1a1a1d}
+.zc svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#map{position:absolute;inset:0;width:100%;height:100%}
+#zg{transform-origin:300px 340px;transform:scale(var(--z,1));transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.kn{fill:rgba(255,255,255,.012);stroke:rgba(255,255,255,.14);stroke-width:1.2;stroke-dasharray:2 5}
+.rg{opacity:.28;filter:url(#bl)}
+.rl{opacity:.95}
+.pls{fill:#fff}
+.heat{opacity:0;transition:opacity .4s}.heat circle{fill:#F0824A}
+.hm .heat{opacity:.55}
+.gl{opacity:.6}.gr{fill:#3DDC84;filter:url(#bl)}.yl{fill:#F2B63D;filter:url(#bl)}.or{fill:#F0824A;filter:url(#bl)}
+.rng{fill:none;stroke:#F0824A;stroke-width:2;opacity:.85;transform-box:fill-box;transform-origin:center;animation:ringp 3.2s ease-in-out infinite}
+@keyframes ringp{0%,100%{transform:scale(.92);opacity:.9}50%{transform:scale(1.1);opacity:.45}}
+.mk{cursor:pointer;outline:none}
+.mk:hover .cb polygon,.mk.on .cb polygon,.mk:focus-visible .cb polygon{filter:brightness(1.25)}
+.cn{stroke:rgba(255,255,255,.22);stroke-width:1;fill:none}
+.co rect{fill:#111112;stroke:#2a2a2d;stroke-width:1;transition:stroke .2s}
+.mk:hover .co rect,.mk.on .co rect,.mk:focus-visible .co rect{stroke:var(--cream)}
+.co .n{font-size:14px;font-weight:500;fill:#fff}.co .r{font-size:11.5px;fill:#8f8f95}
+.co .ic{fill:none;stroke:#303034;stroke-width:1.5}
+.lab rect{fill:#161618;stroke:#2a2a2d}.lab text{font-size:11px;fill:#e5e5e8}
+.bdg circle{fill:#141416;stroke:#33333a;stroke-width:1.3}.bdg text{fill:#fff;font-size:13px;font-weight:500;text-anchor:middle}
+.ib{position:absolute;z-index:3;left:14px;bottom:14px;background:rgba(10,10,11,.9);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;max-width:360px}
+.ib b{display:block;font-size:14px;font-weight:600}.ib span{font-size:12.5px;color:#a0a0a6;line-height:1.45}
+.acts{position:absolute;z-index:3;right:14px;bottom:14px;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.fab{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 20px 0 14px;border-radius:999px;background:var(--cream);color:#1a1208;font-weight:600;font-size:14px;border:0;cursor:pointer;box-shadow:0 10px 30px -8px rgba(248,217,174,.5);transition:transform .2s}
+.fab:hover{transform:translateY(-1px)}
+.fab .c{width:30px;height:30px;border-radius:50%;background:#1a1208;color:var(--cream);display:grid;place-items:center}
+.fab .c svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.fab2{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border-radius:999px;background:#131314;border:1px solid #2c2c30;color:#fff;font-size:14px;cursor:pointer}
+.fab2:hover{border-color:var(--cream)}
+.pop{display:none;position:absolute;z-index:4;right:14px;bottom:140px;width:268px;background:#111112;border:1px solid #2c2c30;border-radius:14px;padding:14px 16px;box-shadow:0 20px 50px -10px rgba(0,0,0,.8)}
+.pop.open{display:block}
+.pop p{margin:0 0 6px;font-size:13px;line-height:1.5;color:#a0a0a6}
+.pop a{display:flex;align-items:center;min-height:38px;font-weight:500;font-size:14px}.pop a:hover{color:var(--cream)}
+.fn2{margin:6px 0 0;font-size:11.5px;color:#7d7d83}
+
+@media (max-width:1180px){.wrap{padding:0 32px}header.hd{grid-template-columns:1fr auto}nav.main{display:none}.center{padding-top:40px}}
+@media (max-width:900px){
+  .dash{grid-template-columns:1fr;grid-template-rows:auto;height:auto}
+  .rail{display:none}
+  .main{grid-template-rows:auto auto}
+  .body{grid-template-columns:1fr;grid-template-rows:auto auto}
+  .main{grid-template-rows:auto auto}
+  .mp{order:0;height:520px;border-bottom:1px solid var(--bd)}
+  .pan{order:1;border-right:0;overflow:visible}
+  .tp{overflow:visible}
+  .tb .k,.tb .sg{display:none}
+  .co,.cn{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .tools .tel{display:none}.pill{min-height:40px;padding:0 14px;font-size:14px}
+  .center{padding-top:28px}.center h1{font-size:38px}.lead{font-size:17px}
+  .ctas .btn.p{width:100%}
+  .partners{margin:44px auto 40px}.partners ul{gap:10px 26px;padding:0 20px}.partners li{font-size:16px}
+  .bezel{padding:6px;border-radius:24px;margin-bottom:56px}.dash{border-radius:19px}
+  .glow{top:520px;width:1000px;height:700px}
+  .top{flex-wrap:wrap;padding:10px 14px;gap:8px;height:auto}
+  .top .ti,.top .usr{display:none}
+  .top h2{font-size:16px}.top .sp{flex:1}
+  .mp{height:460px}
+  .mt{top:62px}
+  .acts{left:12px;right:12px;align-items:stretch}
+  .fab,.fab2{justify-content:center}
+  .ib{display:none}
+  .pop{left:12px;right:12px;width:auto;bottom:128px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.pls{display:none}}
+</style>
+</head>
+<body>
+<section class="hero" aria-labelledby="h">
+<div class="glow" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="#" aria-label="Hewatele home"><i></i>Hewatele</a>
+    <nav class="main" aria-label="Main"><a href="https://www.hewatele.org/">About us</a><a href="#network">Network</a><a href="https://www.hewatele.org/">Solutions</a><a href="https://www.hewatele.org/index.php/media-centre/news">Media centre</a><a href="mailto:info@hewatele.org">Contact</a></nav>
+    <div class="tools"><a class="tel" href="tel:+254796968267">Sales +254 796 968 267</a><a class="pill" href="mailto:info@hewatele.org?subject=Oxygen%20supply%20enquiry">Request supply</a></div>
+  </header>
+  <div class="center">
+    <div class="eyebrow">Medical oxygen, within reach</div>
+    <h1 id="h">Oxygen is essential. <em>Access to it shouldn't be complicated.</em></h1>
+    <p class="lead">Reliable medical oxygen solutions and infrastructure to support healthcare facilities across the region.</p>
+    <div class="ctas"><a class="btn p" href="mailto:info@hewatele.org?subject=Oxygen%20supply%20enquiry">Request Oxygen Supply</a><a class="btn s" href="#network">Explore Our Network</a></div>
+    <p class="note">Concept preview. The dashboard below is a design proposal for a supply access experience on Hewatele's website. It uses sample data, is not a live system, and shows no real operational data.</p>
+    <div class="partners"><small>Partners listed on hewatele.org</small><ul><li>Ministry of Health</li><li>WHO</li><li>Unitaid</li><li>MedAccess</li><li>Grand Challenges Canada</li></ul></div>
+  </div>
+
+  <div class="bezel">
+  <div class="dash" id="network" role="region" aria-label="Proposed supply network dashboard (concept, sample data)">
+    <div class="rail" aria-hidden="true">
+      <div class="logo"></div>
+      <div class="rb sq"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/><path d="M19 5v14" transform="translate(-14 0)"/></svg></div>
+      <div class="hr"></div>
+      <div class="rb"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><path d="M14 17h6M17 14v6"/></svg></div>
+      <div class="hr"></div>
+      <div class="rb on"><svg viewBox="0 0 24 24"><path d="M9 4 4 6v14l5-2 6 2 5-2V4l-5 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
+      <div class="hr"></div>
+      <div class="rb dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+      <div class="rb"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v5M12 16v.01"/></svg></div>
+      <div class="hr"></div>
+      <div class="rb"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M16 5.5a3 3 0 0 1 0 5.5M18 14.6c1.6.6 2.6 2 3 4.4"/></svg></div>
+      <div class="hr"></div>
+      <div class="rb"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></div>
+      <div class="sp"></div>
+      <div class="rb sq" style="border-radius:50%;width:42px;height:42px"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></div>
+    </div>
+    <div class="main">
+      <div class="top">
+        <h2>Supply network</h2><span class="sp"></span>
+        <span class="smpchip">Concept &middot; sample data</span>
+        <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg></span>
+        <span class="ti dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z"/><path d="M10 21h4"/></svg></span>
+        <span class="usr" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 8h14M5 12h9M5 16h12"/></svg><span class="av">H</span></span>
+      </div>
+      <div class="body">
+        <div class="pan">
+          <div class="tabs" role="tablist" aria-label="Dashboard sections"><button role="tab" id="t0" aria-selected="true" aria-controls="p0">Overview</button><button role="tab" id="t1" aria-selected="false" aria-controls="p1">Sites</button><button role="tab" id="t2" aria-selected="false" aria-controls="p2">Contact</button></div>
+          <div class="tp" id="p0" role="tabpanel" aria-labelledby="t0">
+            <div class="fl" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></svg>Filters <b>0</b></span><span>Weekly <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></div>
+            <div class="cd"><h3>Active facilities <em class="smp">Sample</em></h3>{{CHART}}<div class="lg"><span><i style="background:#4BE38B"></i>Current week</span><span><i style="background:#6b6b70"></i>Past week</span></div></div>
+            <div class="cd"><h3>Request status <em class="smp">Sample</em></h3>{{GAUGE}}<div class="gl"><span><i style="background:#F06A6A"></i>Urgent</span><span><i style="background:#F2B63D"></i>In review</span><span><i style="background:#4a4a4e"></i>Closed</span></div></div>
+            <div class="cd"><h3>Distribution of supply <em class="smp">Sample</em></h3><div class="rgs">{{RINGS}}</div><div class="dl"><span>152 6% <b class="u">&#9650;</b></span><span>1 368 2% <b class="d">&#9660;</b></span><span>589 12% <b class="d">&#9660;</b></span></div></div>
+            <div class="cd"><h3>Open requests <em class="smp">Sample</em></h3>
+              <div class="is"><div class="th"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#bbb" stroke-width="1.5" stroke-linecap="round"><rect x="8" y="4" width="8" height="16" rx="3"/><path d="M10 4V3h4v1"/></svg></div><div><b>Request awaiting review</b><span>Sample entry &middot; Nakuru region</span></div><i style="background:#F2B63D"></i></div></div>
+          </div>
+          <div class="tp" id="p1" role="tabpanel" aria-labelledby="t1" hidden>
+            <p class="fn">Named sites. Select one to view it on the map.</p>
+            <div id="siteList" style="display:grid;gap:8px">
+              <button class="row" type="button" data-site="Bungoma"><b>Bungoma</b><span>PSA oxygen plant</span></button>
+              <button class="row" type="button" data-site="Nakuru"><b>Nakuru</b><span>PSA oxygen plant</span></button>
+              <button class="row" type="button" data-site="Nairobi"><b>Nairobi</b><span>Head office, Upperhill</span></button>
+              <button class="row" type="button" data-site="Tatu City"><b>Tatu City</b><span>Manufacturing site</span></button>
+            </div>
+            <p class="fn">Further facility locations would be added once Hewatele supplies them. Names come from hewatele.org and press coverage.</p>
+          </div>
+          <div class="tp" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+            <div class="cd rc"><h3>Reach the team</h3><p>Regional contacts are not listed yet. Until they are, reach the team directly:</p>
+              <a href="tel:+254796968267">Sales +254 796 968 267</a><a href="tel:+254716120120">Main line +254 716 120 120</a><a href="mailto:info@hewatele.org">info@hewatele.org</a></div>
+          </div>
+        </div>
+        <div class="mp" id="mp">
+          <div class="tb"><label class="sr"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Find a named site: Nairobi, Nakuru, Bungoma, Tatu City" aria-label="Find a named site" autocomplete="off"></label>
+            <span class="k" aria-hidden="true">&#8984; + Space</span><span class="sg" aria-hidden="true"><svg class="i2" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></svg>Filters <b>3</b></span><span class="sg ca" aria-hidden="true">Clear all</span><span class="sg" aria-hidden="true"><svg class="i2" viewBox="0 0 24 24"><path d="M5 7h9M18 7h1M5 17h1M10 17h9M12 12h7M5 12h3"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/><circle cx="10" cy="12" r="2"/></svg>Set up view</span></div>
+          <div class="mt" role="group" aria-label="Map view"><button type="button" id="vn" aria-pressed="true">Network</button><button type="button" id="vh" aria-pressed="false">Heatmap</button></div>
+          <div class="zc"><div class="g"><button type="button" id="zi" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button type="button" id="zo" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div>
+            <div class="g"><button type="button" id="zr" aria-label="Reset view"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div></div>
+          {{MAP}}
+          <div class="ib" id="ib" aria-live="polite"><b>Sites named by Hewatele</b><span>Select a block on the map. Routes are illustrative, not delivery routes. Heatmap and figures are sample data.</span></div>
+          <div class="pop" id="pop" role="dialog" aria-label="Regional contacts"><p>Regional contacts are not listed yet. Until they are, reach the team directly:</p><a href="tel:+254796968267">Sales +254 796 968 267</a><a href="tel:+254716120120">Main line +254 716 120 120</a><a href="mailto:info@hewatele.org">info@hewatele.org</a></div>
+          <div class="acts"><button class="fab2" type="button" id="frc" aria-expanded="false" aria-controls="pop">Find regional contact</button><a class="fab" href="mailto:info@hewatele.org?subject=Oxygen%20supply%20enquiry"><span class="c"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>Request oxygen supply</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+</section>
+<script>
+(function(){
+  var ib=document.getElementById('ib'),def=ib.innerHTML,mks=[].slice.call(document.querySelectorAll('.mk'));
+  function show(m){mks.forEach(function(x){x.classList.toggle('on',x===m)});ib.innerHTML=m?'<b>'+m.dataset.name+'</b><span>'+m.dataset.role+'</span>':def}
+  function byName(n){return mks.filter(function(m){return m.dataset.name===n})[0]}
+  mks.forEach(function(m){
+    m.addEventListener('mouseenter',function(){show(m)});m.addEventListener('mouseleave',function(){show(null)});
+    m.addEventListener('focus',function(){show(m)});m.addEventListener('click',function(){show(m)});
+    m.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(m)}});
+  });
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function tab(i){tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i?'true':'false');document.getElementById(t.getAttribute('aria-controls')).hidden=(j!==i)})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){tab(i)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){tab((i+1)%3);tabs[(i+1)%3].focus()}if(e.key==='ArrowLeft'){tab((i+2)%3);tabs[(i+2)%3].focus()}})});
+  document.getElementById('siteList').addEventListener('click',function(e){var b=e.target.closest('[data-site]');if(b){var m=byName(b.dataset.site);if(m)show(m)}});
+  document.getElementById('q').addEventListener('input',function(e){var v=e.target.value.trim().toLowerCase();if(!v){show(null);return}
+    show(mks.filter(function(x){return x.dataset.name.toLowerCase().indexOf(v)>-1})[0]||null)});
+  var base=window.innerWidth<=900?1.9:1,z=base,root=document.documentElement,zg=document.getElementById('zg');
+  if(base>1){zg.style.transformOrigin='170px 370px'}
+  function setZ(n){z=Math.max(base,Math.min(base+.7,n));root.style.setProperty('--z',z)}
+  setZ(base);
+  document.getElementById('zi').addEventListener('click',function(){setZ(z+.3)});
+  document.getElementById('zo').addEventListener('click',function(){setZ(z-.3)});
+  document.getElementById('zr').addEventListener('click',function(){setZ(base)});
+  var mp=document.getElementById('mp'),vn=document.getElementById('vn'),vh=document.getElementById('vh');
+  function view(h){mp.classList.toggle('hm',h);vn.setAttribute('aria-pressed',h?'false':'true');vh.setAttribute('aria-pressed',h?'true':'false')}
+  vn.addEventListener('click',function(){view(false)});vh.addEventListener('click',function(){view(true)});
+  var f=document.getElementById('frc'),pop=document.getElementById('pop');
+  f.addEventListener('click',function(){var o=!pop.classList.contains('open');pop.classList.toggle('open',o);f.setAttribute('aria-expanded',o?'true':'false')});
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){[].forEach.call(document.querySelectorAll('.pls'),function(n){n.remove()})}
+})();
+</script>
+</body>
+</html>
