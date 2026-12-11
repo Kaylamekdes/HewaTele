@@ -173,10 +173,10 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
 
 @media (max-width:1180px){.wrap{padding:0 32px}header.hd{grid-template-columns:1fr auto}nav.main{display:none}.center{padding-top:40px}}
 @media (max-width:900px){
-  /* desktop dashboard kept intact, centred, cropped equally by both screen edges, fading out at the bottom */
-  .bezel{max-width:none;margin:0 -32px;height:620px;overflow:hidden;border:0;border-radius:0;padding:10px 0 0;background:none;box-shadow:none;position:relative;
+  /* stays inside the page margins; the desktop dashboard is centred in a clipped, rounded window and fades out at the bottom */
+  .bezel{max-width:none;margin:0;height:620px;overflow:hidden;padding:0;position:relative;border-radius:28px;
     -webkit-mask-image:linear-gradient(180deg,#000 58%,transparent 97%);mask-image:linear-gradient(180deg,#000 58%,transparent 97%)}
-  .dash{width:1120px;max-width:none;position:absolute;left:50%;top:10px;margin-left:-560px;border-radius:22px;border:1px solid rgba(255,255,255,.22);scale:.8;transform-origin:50% 0}
+  .dash{width:1120px;max-width:none;position:absolute;left:50%;top:10px;margin-left:-560px;border-radius:22px;scale:.8;transform-origin:50% 0}
 }
 @media (max-width:640px){
   .wrap{padding:0 18px}
@@ -184,7 +184,7 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
   .center{padding-top:28px}.center h1{font-size:38px}.lead{font-size:17px}
   .ctas .btn.p{width:100%}
   .partners{margin:44px auto 40px}.partners ul{gap:10px 26px;padding:0 20px}.partners li{font-size:16px}
-  .bezel{margin:0 -18px;height:500px;padding:6px 0 0}.dash{top:6px;border-radius:18px;scale:.62}
+  .bezel{margin:0;height:480px;border-radius:22px}.dash{top:8px;border-radius:18px;scale:.6}
   .glow{top:520px;width:1000px;height:700px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pls{display:none}}
