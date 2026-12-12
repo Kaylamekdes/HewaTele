@@ -25,14 +25,14 @@ extra="""
   /* desktop: dashboard leans back slightly, then tilts forward and straightens as it scrolls into view */
   (function(){
     var bz=R.querySelector('.bezel');if(!bz)return;
-    var mq=matchMedia('(min-width: 901px)'),rm=matchMedia('(prefers-reduced-motion: reduce)'),MAX=18;
+    var mq=matchMedia('(min-width: 901px)'),rm=matchMedia('(prefers-reduced-motion: reduce)'),MAX=7;
     bz.style.transformOrigin='50% 100%';
     function ease(t){return 1-Math.pow(1-t,3)}
     function upd(){
       if(!mq.matches||rm.matches){bz.style.transform='';return}
       var r=bz.getBoundingClientRect(),vh=innerHeight;
       var p=(vh*.98-r.top)/(vh*.62);p=Math.max(0,Math.min(1,p));p=ease(p);
-      bz.style.transform=p>=.999?'none':'perspective(1500px) rotateX('+((1-p)*MAX).toFixed(2)+'deg) scale('+(.92+.08*p).toFixed(4)+')';
+      bz.style.transform=p>=.999?'none':'perspective(1500px) rotateX('+((1-p)*MAX).toFixed(2)+'deg) scale('+(.97+.03*p).toFixed(4)+')';
     }
     var tk=false;function req(){if(!tk){tk=true;requestAnimationFrame(function(){tk=false;upd()})}}
     addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
