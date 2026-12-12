@@ -118,9 +118,10 @@ HEAD='''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <style>
+
 html{scroll-behavior:smooth;background:#05090F}
 body{margin:0;background:#05090F}
-.hwhero{display:block;position:relative;z-index:1;background:#05090F}
+.hwhero{display:block;position:relative;z-index:100;background:#05090F}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
