@@ -25,18 +25,23 @@ extra="""
   /* desktop: dashboard leans back slightly, then tilts forward and straightens as it scrolls into view */
   (function(){
     var bz=R.querySelector('.bezel');if(!bz)return;
-    var mq=matchMedia('(min-width: 901px)'),rm=matchMedia('(prefers-reduced-motion: reduce)'),MAX=7;
+    var mq=matchMedia('(min-width: 901px)'),rm=matchMedia('(prefers-reduced-motion: reduce)'),MAX=4,cur=null,tgt=0,run=false;
     bz.style.transformOrigin='50% 100%';
-    function ease(t){return 1-Math.pow(1-t,3)}
-    function upd(){
-      if(!mq.matches||rm.matches){bz.style.transform='';return}
-      var r=bz.getBoundingClientRect(),vh=innerHeight;
-      var p=(vh*.98-r.top)/(vh*.62);p=Math.max(0,Math.min(1,p));p=ease(p);
-      bz.style.transform=p>=.999?'none':'perspective(1500px) rotateX('+((1-p)*MAX).toFixed(2)+'deg) scale('+(.97+.03*p).toFixed(4)+')';
+    function ease(t){return t*t*(3-2*t)}   /* smoothstep: gentle at both ends */
+    function target(){var r=bz.getBoundingClientRect(),vh=innerHeight;var t=(vh*.98-r.top)/(vh*.62);return ease(Math.max(0,Math.min(1,t)))}
+    function paint(p){bz.style.transform=p>=.9995?'none':'perspective(1500px) rotateX('+((1-p)*MAX).toFixed(3)+'deg) scale('+(.97+.03*p).toFixed(5)+')'}
+    function frame(){
+      cur+=(tgt-cur)*.085;                    /* glide toward the scroll position */
+      if(Math.abs(tgt-cur)<.0006){cur=tgt;run=false}
+      paint(cur);if(run)requestAnimationFrame(frame)
     }
-    var tk=false;function req(){if(!tk){tk=true;requestAnimationFrame(function(){tk=false;upd()})}}
-    addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
-    if(mq.addEventListener){mq.addEventListener('change',req);rm.addEventListener('change',req)}
+    function upd(){
+      if(!mq.matches||rm.matches){bz.style.transform='';run=false;return}
+      tgt=target();if(cur===null){cur=tgt;paint(cur);return}
+      if(!run){run=true;requestAnimationFrame(frame)}
+    }
+    addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);
+    if(mq.addEventListener){mq.addEventListener('change',upd);rm.addEventListener('change',upd)}
     upd();
   })();
   [].forEach.call(R.querySelectorAll('[data-sc]'),function(a){a.addEventListener('click',function(e){
