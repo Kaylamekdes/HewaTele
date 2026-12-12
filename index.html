@@ -30,12 +30,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 header.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;min-height:72px}
 .brand{display:flex;align-items:center;gap:12px;font-family:Newsreader,Georgia,serif;font-size:28px}
 .brand i{width:12px;height:12px;border-radius:6px;background:var(--pu);display:block}
-nav.main{display:flex;gap:4px}
-nav.main a{font-size:15px;color:var(--mut);padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:8px;transition:color .2s,background .2s}
+nav.main{display:flex;gap:6px;justify-self:center}
+nav.main a{white-space:nowrap;font-size:15px;color:var(--mut);padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:8px;transition:color .2s,background .2s}
 nav.main a:hover{color:#fff;background:rgba(255,255,255,.05)}
 .tools{display:flex;align-items:center;gap:18px;justify-content:flex-end}
 .tel{font-size:15px;color:var(--mut);min-height:44px;display:flex;align-items:center}.tel:hover{color:#fff}
-.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#fff;color:#0A1424;font-size:14.5px;font-weight:600;transition:transform .2s,box-shadow .2s}
+.pill{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;min-height:42px;padding:0 20px;border-radius:999px;background:#fff;color:#0A1424;font-size:14.5px;font-weight:600;letter-spacing:-.005em;transition:transform .2s,box-shadow .2s}
 .pill:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px rgba(111,208,242,.8)}
 .center{position:relative;text-align:center;padding:28px 0 0}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--cyl);padding:9px 18px;border:1px solid rgba(111,208,242,.28);border-radius:999px;background:rgba(21,170,226,.08);backdrop-filter:blur(6px)}
@@ -206,7 +206,7 @@ button.row{cursor:pointer}button.row:hover{border-color:var(--cream)}
   <header class="hd">
     <a class="brand" href="#" aria-label="Hewatele home"><i></i>Hewatele</a>
     <nav class="main" aria-label="Main"><a href="#about" data-t="about">About us</a><a href="#network" data-sc="network">Network</a><a href="#supply" data-t="supply">Solutions</a><a href="https://www.hewatele.org/index.php/media-centre/news">Media centre</a><a href="#contact" data-t="contact">Contact</a></nav>
-    <div class="tools"><a class="tel" href="tel:+254796968267">Sales +254 796 968 267</a><a class="pill" href="#contact" data-t="contact">Request supply</a></div>
+    <div class="tools"><a class="pill" href="#contact" data-t="contact">Request supply</a></div>
   </header>
   <div class="center">
     <h1 id="h">Oxygen is essential. Access to it<br class="hb"> shouldn&rsquo;t be <em>complicated.</em></h1>
